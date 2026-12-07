@@ -1,0 +1,552 @@
+#loading-screen .layout-board {
+  min-height: 550px;
+  height: 100vh;
+  background-color: #ffffff;
+}
+#loading-screen .board-overlay {
+  min-height: 550px;
+  height: 100vh;
+}
+#loading-screen .board-backdrop {
+  min-height: 550px;
+  height: 100vh;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.page-curtain {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: #000;
+  z-index: 100005;
+  transform: translateY(0); /* старт: закрывает экран */
+  transition: transform 0.9s ease; /* уезжает вверх */
+  will-change: transform;
+}
+.hide-preloader {
+  transform: translateY(-100%); /* уехать за верх экрана */
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-curtain {
+    transition: opacity 0.35s ease !important;
+  }
+  .hide-preloader {
+    opacity: 0;
+    transform: none;
+  }
+}
+#section-spacing .layout-board {
+  height: 170px;
+  background-color: #ffffff;
+}
+#section-spacing .board-overlay {
+  height: 170px;
+}
+#section-spacing .board-backdrop {
+  height: 170px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing .layout-board,
+  #section-spacing .board-overlay,
+  #section-spacing .board-backdrop {
+    height: 150px;
+  }
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing .layout-board,
+  #section-spacing .board-overlay,
+  #section-spacing .board-backdrop {
+    height: 150px;
+  }
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.text-block-desktop {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+.text-inner-desktop {
+  grid-column: span 6;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  font-size: 16px;
+  line-height: 1.4;
+  font-family: "Inter", sans-serif;
+}
+
+.text-block-mobile {
+  display: none;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+.text-inner-mobile {
+  grid-column: span 12;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.4;
+  font-family: "Inter", sans-serif;
+}
+
+#section-spacing-2 .layout-board {
+  height: 100px;
+  background-color: #ffffff;
+}
+#section-spacing-2 .board-overlay {
+  height: 100px;
+}
+#section-spacing-2 .board-backdrop {
+  height: 100px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+#section-spacing-3 .layout-board {
+  height: 100px;
+  background-color: #ffffff;
+}
+#section-spacing-3 .board-overlay {
+  height: 100px;
+}
+#section-spacing-3 .board-backdrop {
+  height: 100px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.gallery-desktop {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  padding: 10px;
+  font-family: "Inter", sans-serif;
+}
+
+.gallery-mobile {
+  display: none;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  padding: 10px;
+  font-family: "Inter", sans-serif;
+}
+
+/* Десктопные элементы */
+.gallery-item-desktop {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-image-desktop {
+  /* убрано фиксированное height */
+}
+
+.gallery-image-desktop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-spacer {
+  grid-column: span 1;
+}
+
+.right-text {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+}
+
+.text-content {
+  padding-top: 150px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* Мобильные элементы */
+.gallery-item-mobile {
+  grid-column: span 12;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-item-mobile--spaced {
+  margin-top: 30px;
+}
+
+/* Только для изображения */
+.gallery-image-mobile {
+  height: 30vh;
+}
+
+.gallery-image-mobile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Новый класс для текста в мобильной версии */
+.text-mobile {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* Общие стили изображения */
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#section-spacing-4 .layout-board {
+  height: 100px;
+  background-color: #ffffff;
+}
+#section-spacing-4 .board-overlay {
+  height: 100px;
+}
+#section-spacing-4 .board-backdrop {
+  height: 100px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.contact-info-block {
+  font-family: Inter, sans-serif;
+  padding: 10px 10px;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  margin: 0 auto;
+  color: #000 !important;
+}
+
+a {
+  color: #000 !important;
+  text-decoration: none;
+}
+
+.contact-heading {
+  padding-top: 10px;
+  grid-column: span 6;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.contact-info {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.contact-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  flex-direction: column;
+  padding: 10px 0px 10px 0px;
+  border-bottom: 1px solid #e0e0e0;
+  transition: all 0.1s ease;
+}
+
+.contact-row:hover,
+.contact-row:hover:link,
+.contact-row:hover:visited {
+  background-color: #000000;
+  color: #ffffff !important;
+  padding-left: 10px;
+}
+
+.contact-label {
+  font-size: 14px;
+  grid-column: span 2;
+  font-weight: 500;
+}
+
+.contact-value {
+  font-size: 14px;
+  grid-column: span 4;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .grid-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-heading {
+    grid-column: span 2;
+    margin-bottom: 20px;
+  }
+
+  .contact-info {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 980px) {
+  .desktop-layout {
+    display: none !important;
+  }
+  .mobile-layout {
+    display: grid !important;
+  }
+}
+
+/* фон-плейсхолдер у родителя, пока картинка грузится */
+.image-placeholder {
+  background-color: #f8f8f8 !important;
+}
+
+/* плавное появление изображений */
+.lazy-fade {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  display: block; /* на всякий случай, чтобы не было inline-gap артефактов */
+}
+.lazy-fade.loaded {
+  opacity: 1;
+}
+
+/* уважение prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .lazy-fade {
+    transition: none;
+    opacity: 1;
+  }
+}
+
+#section-spacing-5 .layout-board {
+  height: 50px;
+  background-color: #ffffff;
+}
+#section-spacing-5 .board-overlay {
+  height: 50px;
+}
+#section-spacing-5 .board-backdrop {
+  height: 50px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-5 .layout-board,
+  #section-spacing-5 .board-overlay,
+  #section-spacing-5 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-5 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-5 .layout-board,
+  #section-spacing-5 .board-overlay,
+  #section-spacing-5 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-5 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-5 .layout-board,
+  #section-spacing-5 .board-overlay,
+  #section-spacing-5 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-5 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-5 .layout-board,
+  #section-spacing-5 .board-overlay,
+  #section-spacing-5 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-5 .board-backdrop {
+    background-attachment: scroll;
+  }
+}

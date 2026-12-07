@@ -1,0 +1,664 @@
+#loading-screen .layout-board {
+  min-height: 550px;
+  height: 100vh;
+  background-color: #ffffff;
+}
+#loading-screen .board-overlay {
+  min-height: 550px;
+  height: 100vh;
+}
+#loading-screen .board-backdrop {
+  min-height: 550px;
+  height: 100vh;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.page-curtain {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: #000;
+  z-index: 100005;
+  transform: translateY(0); /* старт: закрывает экран */
+  transition: transform 0.9s ease; /* уезжает вверх */
+  will-change: transform;
+}
+.hide-preloader {
+  transform: translateY(-100%); /* уехать за верх экрана */
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-curtain {
+    transition: opacity 0.35s ease !important;
+  }
+  .hide-preloader {
+    opacity: 0;
+    transform: none;
+  }
+}
+#project-hero .layout-board {
+  min-height: 550px;
+  height: 100vh;
+  background-color: #000000;
+}
+#project-hero .board-overlay {
+  min-height: 550px;
+  height: 100vh;
+}
+#project-hero .board-backdrop {
+  min-height: 550px;
+  height: 100vh;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+#project-hero .layout-item.cover-media {
+  z-index: 3;
+  top: 0px;
+  left: calc(50% - 50% + 0px);
+  width: 100%;
+  height: 100%;
+}
+#project-hero .layout-item.cover-media .item-content {
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+}
+@media screen and (max-width: 1199px) {
+  #project-hero .layout-item.cover-media {
+    display: table;
+  }
+}
+@media screen and (max-width: 959px) {
+  #project-hero .layout-item.cover-media {
+    display: table;
+  }
+}
+@media screen and (max-width: 639px) {
+  #project-hero .layout-item.cover-media {
+    display: table;
+  }
+}
+@media screen and (max-width: 479px) {
+  #project-hero .layout-item.cover-media {
+    display: table;
+    top: -132px;
+    height: 52%;
+  }
+}
+#project-hero .layout-item.project-client {
+  color: #ffffff;
+  z-index: 3;
+  top: calc(50vh - 12.5px + 25px);
+  left: 10px;
+  width: 154px;
+  height: 25px;
+}
+#project-hero .layout-item.project-client .item-content {
+  vertical-align: middle;
+  color: #ffffff;
+  font-size: 16px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  text-shadow: var(--item-shadow-text-x, 0px) var(--item-shadow-text-y, 0px)
+    var(--item-shadow-text-blur, 0px)
+    rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
+}
+@media screen and (max-width: 1199px) {
+  #project-hero .layout-item.project-client {
+    display: table;
+    width: px;
+  }
+  #project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 959px) {
+  #project-hero .layout-item.project-client {
+    display: table;
+    width: px;
+  }
+  #project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 639px) {
+  #project-hero .layout-item.project-client {
+    display: table;
+    width: px;
+  }
+  #project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 479px) {
+  #project-hero .layout-item.project-client {
+    display: table;
+    width: 286px;
+  }
+  #project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+#project-hero .layout-item.project-location {
+  color: #ffffff;
+  z-index: 3;
+  top: calc(50vh - 12.5px + 0px);
+  left: 10px;
+  width: 184px;
+  height: auto;
+}
+#project-hero .layout-item.project-location .item-content {
+  vertical-align: middle;
+  color: #ffffff;
+  font-size: 16px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 700;
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  text-shadow: var(--item-shadow-text-x, 0px) var(--item-shadow-text-y, 0px)
+    var(--item-shadow-text-blur, 0px)
+    rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
+}
+@media screen and (max-width: 1199px) {
+  #project-hero .layout-item.project-location {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #project-hero .layout-item.project-location .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 959px) {
+  #project-hero .layout-item.project-location {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #project-hero .layout-item.project-location .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 639px) {
+  #project-hero .layout-item.project-location {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #project-hero .layout-item.project-location .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 479px) {
+  #project-hero .layout-item.project-location {
+    display: table;
+    width: 286px;
+    height: auto;
+  }
+  #project-hero .layout-item.project-location .item-content {
+    vertical-align: middle;
+    white-space: normal;
+    background-size: cover;
+  }
+}
+.project-cover {
+  height: 100vh;
+  background-color: #000000;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.project-cover.loaded {
+  opacity: 1;
+}
+#mobile-project-hero .layout-board {
+  min-height: 550px;
+  height: 50vh;
+  background-color: #000000;
+}
+#mobile-project-hero .board-overlay {
+  min-height: 550px;
+  height: 50vh;
+}
+#mobile-project-hero .board-backdrop {
+  min-height: 550px;
+  height: 50vh;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #mobile-project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #mobile-project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #mobile-project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #mobile-project-hero .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+#mobile-project-hero .layout-item.cover-media {
+  z-index: 3;
+  top: 0px;
+  left: calc(50% - 50% + 0px);
+  width: 100%;
+  height: 100%;
+}
+#mobile-project-hero .layout-item.cover-media .item-content {
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+}
+@media screen and (max-width: 1199px) {
+  #mobile-project-hero .layout-item.cover-media {
+    display: table;
+  }
+}
+@media screen and (max-width: 959px) {
+  #mobile-project-hero .layout-item.cover-media {
+    display: table;
+  }
+}
+@media screen and (max-width: 639px) {
+  #mobile-project-hero .layout-item.cover-media {
+    display: table;
+  }
+}
+@media screen and (max-width: 479px) {
+  #mobile-project-hero .layout-item.cover-media {
+    display: table;
+    top: 0px;
+    height: 100%;
+  }
+}
+#mobile-project-hero .layout-item.project-client {
+  color: #ffffff;
+  z-index: 3;
+  top: calc(50vh - 25px + -20px);
+  left: 179px;
+  width: 173px;
+  height: auto;
+}
+#mobile-project-hero .layout-item.project-client .item-content {
+  vertical-align: middle;
+  color: #ffffff;
+  font-size: 16px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  text-shadow: var(--item-shadow-text-x, 0px) var(--item-shadow-text-y, 0px)
+    var(--item-shadow-text-blur, 0px)
+    rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
+}
+@media screen and (max-width: 1199px) {
+  #mobile-project-hero .layout-item.project-client {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 959px) {
+  #mobile-project-hero .layout-item.project-client {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 639px) {
+  #mobile-project-hero .layout-item.project-client {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 479px) {
+  #mobile-project-hero .layout-item.project-client {
+    display: table;
+    top: calc(550px - 25px + -20px);
+    left: 177px;
+    width: 137px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-client .item-content {
+    white-space: normal;
+    background-size: cover;
+    -webkit-transform: rotate(0deg);
+    -moz-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+}
+#mobile-project-hero .layout-item.project-location {
+  color: #ffffff;
+  z-index: 3;
+  top: calc(50vh - 25px + -20px);
+  left: 10px;
+  width: 149px;
+  height: auto;
+}
+#mobile-project-hero .layout-item.project-location .item-content {
+  vertical-align: middle;
+  color: #ffffff;
+  font-size: 16px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 700;
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  text-shadow: var(--item-shadow-text-x, 0px) var(--item-shadow-text-y, 0px)
+    var(--item-shadow-text-blur, 0px)
+    rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
+}
+@media screen and (max-width: 1199px) {
+  #mobile-project-hero .layout-item.project-location {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-location .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 959px) {
+  #mobile-project-hero .layout-item.project-location {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-location .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 639px) {
+  #mobile-project-hero .layout-item.project-location {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-location .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 479px) {
+  #mobile-project-hero .layout-item.project-location {
+    display: table;
+    top: calc(550px - 25px + -20px);
+    width: 147px;
+    height: auto;
+  }
+  #mobile-project-hero .layout-item.project-location .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+.mobile-cover {
+  height: 100%;
+  background-color: #000;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.mobile-cover.loaded {
+  opacity: 1;
+}
+
+#section-spacing .layout-board {
+  height: 100px;
+  background-color: #ffffff;
+}
+#section-spacing .board-overlay {
+  height: 100px;
+}
+#section-spacing .board-backdrop {
+  height: 100px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing .layout-board,
+  #section-spacing .board-overlay,
+  #section-spacing .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing .layout-board,
+  #section-spacing .board-overlay,
+  #section-spacing .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing .layout-board,
+  #section-spacing .board-overlay,
+  #section-spacing .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+@media (max-width: 980px) {
+  .desktop-layout {
+    display: none !important;
+  }
+  .mobile-layout {
+    display: grid !important;
+  }
+}
+
+/* фон-плейсхолдер у родителя, пока картинка грузится */
+.image-placeholder {
+  background-color: #f8f8f8 !important;
+}
+
+/* плавное появление изображений */
+.lazy-fade {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  display: block; /* на всякий случай, чтобы не было inline-gap артефактов */
+}
+.lazy-fade.loaded {
+  opacity: 1;
+}
+
+/* уважение prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .lazy-fade {
+    transition: none;
+    opacity: 1;
+  }
+}
+
+#section-spacing-2 .layout-board {
+  height: 100px;
+  background-color: #ffffff;
+}
+#section-spacing-2 .board-overlay {
+  height: 100px;
+}
+#section-spacing-2 .board-backdrop {
+  height: 100px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 50px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}

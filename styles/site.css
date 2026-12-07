@@ -1,0 +1,102 @@
+html {
+  scrollbar-width: none;
+  -webkit-text-size-adjust: 100%;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+body {
+  margin: 0;
+  color: #000;
+  font-family: Inter, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.layout-board {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.board-backdrop,
+.board-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  pointer-events: none;
+}
+.board-overlay {
+  z-index: 1;
+}
+.layout-item {
+  position: absolute;
+  display: table;
+  box-sizing: border-box;
+}
+.item-content {
+  display: table-cell;
+  vertical-align: middle;
+  width: 100%;
+  box-sizing: border-box;
+}
+.brand-image {
+  width: 100%;
+  display: block;
+}
+.item-button .item-content {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  cursor: pointer;
+}
+.button-outline {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.item-html .item-content {
+  vertical-align: top;
+}
+nav .layout-board {
+  pointer-events: none;
+}
+nav .layout-item {
+  pointer-events: auto;
+}
+[data-menu-state] {
+  transition:
+    opacity 0.2s ease-in-out,
+    visibility 0.2s;
+}
+nav[data-expanded="false"] [data-menu-state="open"],
+nav[data-expanded="true"] [data-menu-state="closed"] {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+@media (min-width: 981px) {
+  .mobile-section {
+    display: none !important;
+  }
+}
+@media (max-width: 980px) {
+  .desktop-section {
+    display: none !important;
+  }
+}
+.faq-question {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  text-align: left;
+}

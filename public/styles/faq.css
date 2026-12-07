@@ -1,0 +1,546 @@
+#loading-screen .layout-board {
+  min-height: 550px;
+  height: 100vh;
+  background-color: #ffffff;
+}
+#loading-screen .board-overlay {
+  min-height: 550px;
+  height: 100vh;
+}
+#loading-screen .board-backdrop {
+  min-height: 550px;
+  height: 100vh;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #loading-screen .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.page-curtain {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: #000;
+  z-index: 100005;
+  transform: translateY(0); /* старт: закрывает экран */
+  transition: transform 0.9s ease; /* уезжает вверх */
+  will-change: transform;
+}
+.hide-preloader {
+  transform: translateY(-100%); /* уехать за верх экрана */
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-curtain {
+    transition: opacity 0.35s ease !important;
+  }
+  .hide-preloader {
+    opacity: 0;
+    transform: none;
+  }
+}
+#section-spacing .layout-board {
+  height: 170px;
+  background-color: #ffffff;
+}
+#section-spacing .board-overlay {
+  height: 170px;
+}
+#section-spacing .board-backdrop {
+  height: 170px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing .layout-board,
+  #section-spacing .board-overlay,
+  #section-spacing .board-backdrop {
+    height: 150px;
+  }
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing .layout-board,
+  #section-spacing .board-overlay,
+  #section-spacing .board-backdrop {
+    height: 150px;
+  }
+  #section-spacing .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+#faq .layout-board {
+  height: 45px;
+  background-color: #ffffff;
+}
+#faq .board-overlay {
+  height: 45px;
+}
+#faq .board-backdrop {
+  height: 45px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #faq .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #faq .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #faq .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #faq .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+#faq .layout-item.section-label {
+  color: #000000;
+  z-index: 3;
+  top: 8px;
+  left: 10px;
+  width: 76px;
+  height: auto;
+}
+#faq .layout-item.section-label .item-content {
+  vertical-align: middle;
+  color: #000000;
+  font-size: 20px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 700;
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  text-shadow: var(--item-shadow-text-x, 0px) var(--item-shadow-text-y, 0px)
+    var(--item-shadow-text-blur, 0px)
+    rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
+}
+@media screen and (max-width: 1199px) {
+  #faq .layout-item.section-label {
+    display: table;
+    width: px;
+    height: auto;
+  }
+  #faq .layout-item.section-label .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 959px) {
+  #faq .layout-item.section-label {
+    display: table;
+    top: 10px;
+    width: px;
+    height: auto;
+  }
+  #faq .layout-item.section-label .item-content {
+    white-space: normal;
+    font-size: 16px;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 639px) {
+  #faq .layout-item.section-label {
+    display: table;
+    top: 10px;
+    width: 170px;
+    height: auto;
+  }
+  #faq .layout-item.section-label .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 479px) {
+  #faq .layout-item.section-label {
+    display: table;
+    width: 189px;
+    height: auto;
+  }
+  #faq .layout-item.section-label .item-content {
+    white-space: normal;
+    background-size: cover;
+  }
+}
+#section-spacing-2 .layout-board {
+  height: 100px;
+  background-color: #ffffff;
+}
+#section-spacing-2 .board-overlay {
+  height: 100px;
+}
+#section-spacing-2 .board-backdrop {
+  height: 100px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-2 .layout-board,
+  #section-spacing-2 .board-overlay,
+  #section-spacing-2 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-2 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.faq-wrapper {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  padding: 40px 10px;
+  font-family: "Inter", sans-serif;
+}
+
+.faq-left {
+  grid-column: span 6;
+  display: flex;
+  align-items: flex-start;
+}
+
+.faq-heading {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.faq-right {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-item {
+  border-top: 1px solid #000;
+}
+
+.faq-item.faq-last {
+  border-bottom: 1px solid #000;
+}
+
+.faq-question {
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.faq-toggle-box {
+  width: 25px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.faq-toggle {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1;
+  text-align: center;
+}
+
+.faq-answer {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.4s ease;
+}
+
+.faq-answer-inner {
+  padding: 10px 0 30px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .faq-wrapper {
+    display: block;
+    padding: 50px 10px;
+  }
+
+  .faq-left,
+  .faq-right {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .faq-heading {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .faq-right {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+#section-spacing-3 .layout-board {
+  height: 200px;
+  background-color: #ffffff;
+}
+#section-spacing-3 .board-overlay {
+  height: 200px;
+}
+#section-spacing-3 .board-backdrop {
+  height: 200px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-3 .layout-board,
+  #section-spacing-3 .board-overlay,
+  #section-spacing-3 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-3 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+.contact-info-block {
+  font-family: Inter, sans-serif;
+  padding: 10px 10px;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  margin: 0 auto;
+  color: #000 !important;
+}
+
+.contact-heading {
+  padding-top: 10px;
+  grid-column: span 6;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.contact-info {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.contact-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  flex-direction: column;
+  padding: 10px 0px 10px 0px;
+  border-bottom: 1px solid #e0e0e0;
+  transition: all 0.1s ease;
+}
+
+.contact-row:hover,
+.contact-row:hover:link,
+.contact-row:hover:visited {
+  background-color: #000000;
+  color: #ffffff !important;
+  padding-left: 10px;
+}
+
+.contact-label {
+  font-size: 14px;
+  grid-column: span 2;
+  font-weight: 500;
+}
+
+.contact-value {
+  font-size: 14px;
+  grid-column: span 4;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .grid-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-heading {
+    grid-column: span 2;
+    margin-bottom: 20px;
+  }
+
+  .contact-info {
+    grid-column: span 2;
+  }
+}
+
+#section-spacing-4 .layout-board {
+  height: 250px;
+  background-color: #ffffff;
+}
+#section-spacing-4 .board-overlay {
+  height: 250px;
+}
+#section-spacing-4 .board-backdrop {
+  height: 250px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1699px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 1199px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 150px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 100px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  #section-spacing-4 .layout-board,
+  #section-spacing-4 .board-overlay,
+  #section-spacing-4 .board-backdrop {
+    height: 150px;
+  }
+  #section-spacing-4 .board-backdrop {
+    background-attachment: scroll;
+  }
+}

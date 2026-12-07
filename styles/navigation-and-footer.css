@@ -1,0 +1,7384 @@
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-board {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  top: 0;
+  z-index: 990;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-board {
+  height: 31px;
+  overflow: visible;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .board-overlay {
+  height: 31px;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .board-backdrop {
+  height: 31px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-board,
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .board-overlay,
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .board-backdrop {
+    height: 34px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+:where([data-page="get-in-touch"]) #dark-navigation .layout-board {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  top: 0;
+  z-index: 990;
+}
+:where([data-page="get-in-touch"]) #dark-navigation .layout-board {
+  height: 31px;
+  overflow: visible;
+}
+:where([data-page="get-in-touch"]) #dark-navigation .board-overlay {
+  height: 31px;
+}
+:where([data-page="get-in-touch"]) #dark-navigation .board-backdrop {
+  height: 31px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  :where([data-page="get-in-touch"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  :where([data-page="get-in-touch"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  :where([data-page="get-in-touch"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  :where([data-page="get-in-touch"]) #dark-navigation .layout-board,
+  :where([data-page="get-in-touch"]) #dark-navigation .board-overlay,
+  :where([data-page="get-in-touch"]) #dark-navigation .board-backdrop {
+    min-height: 34px;
+    height: 100vh;
+  }
+  :where([data-page="get-in-touch"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+:where([data-page="home"]) #dark-navigation .layout-board {
+  height: 31px;
+  overflow: visible;
+}
+:where([data-page="home"]) #dark-navigation .board-overlay {
+  height: 31px;
+}
+:where([data-page="home"]) #dark-navigation .board-backdrop {
+  height: 31px;
+  background-position: center center;
+  background-attachment: scroll;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media screen and (max-width: 1199px) {
+  :where([data-page="home"]) #dark-navigation .layout-board,
+  :where([data-page="home"]) #dark-navigation .board-overlay,
+  :where([data-page="home"]) #dark-navigation .board-backdrop {
+    height: 31px;
+  }
+  :where([data-page="home"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 959px) {
+  :where([data-page="home"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 639px) {
+  :where([data-page="home"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+@media screen and (max-width: 479px) {
+  :where([data-page="home"]) #dark-navigation .layout-board,
+  :where([data-page="home"]) #dark-navigation .board-overlay,
+  :where([data-page="home"]) #dark-navigation .board-backdrop {
+    height: 34px;
+  }
+  :where([data-page="home"]) #dark-navigation .board-backdrop {
+    background-attachment: scroll;
+  }
+}
+
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"]
+  )
+  #dark-navigation
+  .layout-item.desktop-works {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 56px + -196px);
+  width: 56px;
+  height: 25px;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"]
+  )
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"]
+  )
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content::after {
+  display: none;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"]
+  )
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"]
+  )
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"]
+  )
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover {
+    color: #000000;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works {
+    display: block;
+    top: -356px;
+    left: calc(100% - 56px + 84px);
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"]
+    )
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"]
+      )
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+:where([data-page="works"]) #dark-navigation .layout-item.desktop-works {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 56px + -196px);
+  width: 56px;
+  height: 25px;
+}
+:where([data-page="works"])
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-color: #dddddd;
+  --item-bgcolor-image: none;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  background-color: var(--item-bgcolor-color, transparent);
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where([data-page="works"])
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content::after {
+  display: none;
+}
+:where([data-page="works"])
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where([data-page="works"])
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where([data-page="works"])
+  #dark-navigation
+  .layout-item.desktop-works
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover {
+    color: #000000;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where([data-page="works"]) #dark-navigation .layout-item.desktop-works {
+    display: block;
+    width: px;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where([data-page="works"]) #dark-navigation .layout-item.desktop-works {
+    display: block;
+    width: px;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where([data-page="works"]) #dark-navigation .layout-item.desktop-works {
+    display: block;
+    width: px;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where([data-page="works"]) #dark-navigation .layout-item.desktop-works {
+    display: block;
+    top: -356px;
+    left: calc(100% - 56px + 84px);
+    width: px;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="works"])
+    #dark-navigation
+    .layout-item.desktop-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="works"])
+      #dark-navigation
+      .layout-item.desktop-works
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+#dark-navigation .layout-item.studio-logo {
+  z-index: 3;
+  top: 5px;
+  left: 10px;
+  width: 48px;
+  height: auto;
+}
+#dark-navigation .layout-item.studio-logo .item-content {
+  border-radius: 0px 0px 0px 0px;
+  background-position: center center;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+}
+#dark-navigation .layout-item.studio-logo .brand-image {
+  border-radius: 0px 0px 0px 0px;
+  object-position: center center;
+}
+@media screen and (max-width: 1199px) {
+  #dark-navigation .layout-item.studio-logo {
+    display: table;
+    height: auto;
+  }
+}
+@media screen and (max-width: 959px) {
+  #dark-navigation .layout-item.studio-logo {
+    display: table;
+    height: auto;
+  }
+}
+@media screen and (max-width: 639px) {
+  #dark-navigation .layout-item.studio-logo {
+    display: table;
+    height: auto;
+  }
+}
+@media screen and (max-width: 479px) {
+  #dark-navigation .layout-item.studio-logo {
+    display: table;
+    height: auto;
+  }
+}
+
+:where([data-page="about"]) #dark-navigation .layout-item.desktop-about {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 55px + -140px);
+  width: 55px;
+  height: 25px;
+}
+:where([data-page="about"])
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-color: #dddddd;
+  --item-bgcolor-image: none;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  background-color: var(--item-bgcolor-color, transparent);
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where([data-page="about"])
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content::after {
+  display: none;
+}
+:where([data-page="about"])
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where([data-page="about"])
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where([data-page="about"])
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover {
+    color: #000000;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where([data-page="about"]) #dark-navigation .layout-item.desktop-about {
+    display: block;
+    width: px;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where([data-page="about"]) #dark-navigation .layout-item.desktop-about {
+    display: block;
+    width: px;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where([data-page="about"]) #dark-navigation .layout-item.desktop-about {
+    display: block;
+    width: px;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where([data-page="about"]) #dark-navigation .layout-item.desktop-about {
+    display: block;
+    top: -356px;
+    left: calc(100% - 55px + 136px);
+    width: px;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="about"])
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="about"])
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+:where(
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-about {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 55px + -140px);
+  width: 55px;
+  height: 25px;
+}
+:where(
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where(
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content::after {
+  display: none;
+}
+:where(
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where(
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where(
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-about
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover {
+    color: #000000;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about {
+    display: block;
+    top: -356px;
+    left: calc(100% - 55px + 136px);
+    width: px;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-about
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+#dark-navigation .layout-item.close-menu {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: -241px;
+  left: calc(100% - 25px + -447px);
+  width: 25px;
+  height: 25px;
+}
+#dark-navigation .layout-item.close-menu .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+#dark-navigation .layout-item.close-menu .item-content::after {
+  display: none;
+}
+#dark-navigation .layout-item.close-menu .item-content .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+#dark-navigation .layout-item.close-menu .item-content .button-outline::before {
+  display: none;
+}
+#dark-navigation .layout-item.close-menu .item-content .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.close-menu .item-content:hover::after {
+    opacity: 0;
+  }
+  #dark-navigation .layout-item.close-menu .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.close-menu .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.close-menu .item-content:hover {
+    color: #000000;
+  }
+  #dark-navigation .layout-item.close-menu .item-content:hover .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  #dark-navigation .layout-item.close-menu {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.close-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.close-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.close-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  #dark-navigation .layout-item.close-menu {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.close-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.close-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.close-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  #dark-navigation .layout-item.close-menu {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.close-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.close-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.close-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  #dark-navigation .layout-item.close-menu {
+    display: block;
+    top: 4px;
+    left: calc(100% - 25px + -10px);
+    width: px;
+  }
+  #dark-navigation .layout-item.close-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    --item-bgcolor-color: #f1efef;
+    --item-bgcolor-image: none;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.close-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.close-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.close-menu
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.close-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+#dark-navigation .layout-item.open-menu {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: -210px;
+  left: calc(100% - 51px + -484px);
+  width: 51px;
+  height: 25px;
+}
+#dark-navigation .layout-item.open-menu .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+#dark-navigation .layout-item.open-menu .item-content::after {
+  display: none;
+}
+#dark-navigation .layout-item.open-menu .item-content .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+#dark-navigation .layout-item.open-menu .item-content .button-outline::before {
+  display: none;
+}
+#dark-navigation .layout-item.open-menu .item-content .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.open-menu .item-content:hover::after {
+    opacity: 0;
+  }
+  #dark-navigation .layout-item.open-menu .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.open-menu .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.open-menu .item-content:hover {
+    color: #000000;
+  }
+  #dark-navigation .layout-item.open-menu .item-content:hover .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  #dark-navigation .layout-item.open-menu {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.open-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.open-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.open-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  #dark-navigation .layout-item.open-menu {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.open-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.open-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.open-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  #dark-navigation .layout-item.open-menu {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.open-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.open-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.open-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  #dark-navigation .layout-item.open-menu {
+    display: block;
+    top: 4px;
+    left: calc(100% - 51px + -10px);
+    width: px;
+  }
+  #dark-navigation .layout-item.open-menu .item-content {
+    white-space: normal;
+    background-size: cover;
+    --item-bgcolor-color: #ffffff;
+    --item-bgcolor-image: none;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.open-menu .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.open-menu
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation .layout-item.open-menu .item-content .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.open-menu .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-faq {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 33px + -10px);
+  width: 33px;
+  height: 25px;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content::after {
+  display: none;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="foto"],
+    [data-page="get-in-touch"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover {
+    color: #000000;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq {
+    display: block;
+    top: -355px;
+    left: calc(100% - 33px + 260px);
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="foto"],
+      [data-page="get-in-touch"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="foto"],
+        [data-page="get-in-touch"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+:where([data-page="faq"]) #dark-navigation .layout-item.desktop-faq {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 33px + -10px);
+  width: 33px;
+  height: 25px;
+}
+:where([data-page="faq"])
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-color: #dddddd;
+  --item-bgcolor-image: none;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  background-color: var(--item-bgcolor-color, transparent);
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where([data-page="faq"])
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content::after {
+  display: none;
+}
+:where([data-page="faq"])
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where([data-page="faq"])
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where([data-page="faq"])
+  #dark-navigation
+  .layout-item.desktop-faq
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover {
+    color: #000000;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where([data-page="faq"]) #dark-navigation .layout-item.desktop-faq {
+    display: block;
+    width: px;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where([data-page="faq"]) #dark-navigation .layout-item.desktop-faq {
+    display: block;
+    width: px;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where([data-page="faq"]) #dark-navigation .layout-item.desktop-faq {
+    display: block;
+    width: px;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where([data-page="faq"]) #dark-navigation .layout-item.desktop-faq {
+    display: block;
+    top: -355px;
+    left: calc(100% - 33px + 260px);
+    width: px;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="faq"])
+    #dark-navigation
+    .layout-item.desktop-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="faq"])
+      #dark-navigation
+      .layout-item.desktop-faq
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-contact {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 95px + -44px);
+  width: 95px;
+  height: 25px;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content::after {
+  display: none;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where(
+    [data-page="about"],
+    [data-page="dnda-as"],
+    [data-page="faq"],
+    [data-page="foto"],
+    [data-page="home"],
+    [data-page="j3-architects"],
+    [data-page="kalleso-arkitekter"],
+    [data-page="reve-partners"],
+    [data-page="works"]
+  )
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover {
+    color: #000000;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    top: -356px;
+    left: calc(100% - 95px + 226px);
+    width: px;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where(
+      [data-page="about"],
+      [data-page="dnda-as"],
+      [data-page="faq"],
+      [data-page="foto"],
+      [data-page="home"],
+      [data-page="j3-architects"],
+      [data-page="kalleso-arkitekter"],
+      [data-page="reve-partners"],
+      [data-page="works"]
+    )
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where(
+        [data-page="about"],
+        [data-page="dnda-as"],
+        [data-page="faq"],
+        [data-page="foto"],
+        [data-page="home"],
+        [data-page="j3-architects"],
+        [data-page="kalleso-arkitekter"],
+        [data-page="reve-partners"],
+        [data-page="works"]
+      )
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+:where([data-page="get-in-touch"])
+  #dark-navigation
+  .layout-item.desktop-contact {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: 4px;
+  left: calc(100% - 95px + -44px);
+  width: 95px;
+  height: 25px;
+}
+:where([data-page="get-in-touch"])
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-color: #dddddd;
+  --item-bgcolor-image: none;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  background-color: var(--item-bgcolor-color, transparent);
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+:where([data-page="get-in-touch"])
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content::after {
+  display: none;
+}
+:where([data-page="get-in-touch"])
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content
+  .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+:where([data-page="get-in-touch"])
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+:where([data-page="get-in-touch"])
+  #dark-navigation
+  .layout-item.desktop-contact
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover::after {
+    opacity: 0;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover {
+    color: #000000;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    width: px;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    width: px;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    width: px;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact {
+    display: block;
+    top: -356px;
+    left: calc(100% - 95px + 226px);
+    width: px;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content {
+    white-space: normal;
+    background-size: cover;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content::after {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-label {
+    overflow: visible;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  :where([data-page="get-in-touch"])
+    #dark-navigation
+    .layout-item.desktop-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover::after {
+      opacity: 0;
+    }
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    :where([data-page="get-in-touch"])
+      #dark-navigation
+      .layout-item.desktop-contact
+      .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+#dark-navigation .layout-item.mobile-faq {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: -106px;
+  left: calc(100% - 33px + -484px);
+  width: 33px;
+  height: 23px;
+}
+#dark-navigation .layout-item.mobile-faq .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+#dark-navigation .layout-item.mobile-faq .item-content::after {
+  display: none;
+}
+#dark-navigation .layout-item.mobile-faq .item-content .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+#dark-navigation .layout-item.mobile-faq .item-content .button-outline::before {
+  display: none;
+}
+#dark-navigation .layout-item.mobile-faq .item-content .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-faq .item-content:hover::after {
+    opacity: 0;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-faq .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-faq .item-content:hover {
+    color: #000000;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content:hover .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  #dark-navigation .layout-item.mobile-faq {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  #dark-navigation .layout-item.mobile-faq {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  #dark-navigation .layout-item.mobile-faq {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  #dark-navigation .layout-item.mobile-faq {
+    display: block;
+    top: -29px;
+    left: calc(100% - 33px + -10px);
+    width: px;
+    height: 25px;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content {
+    white-space: normal;
+    background-size: cover;
+    --item-bgcolor-color: #f1efef;
+    --item-bgcolor-image: none;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-faq .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-faq
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-faq .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+#dark-navigation .layout-item.mobile-about {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: -158px;
+  left: calc(100% - 51px + -484px);
+  width: 51px;
+  height: 25px;
+}
+#dark-navigation .layout-item.mobile-about .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+#dark-navigation .layout-item.mobile-about .item-content::after {
+  display: none;
+}
+#dark-navigation .layout-item.mobile-about .item-content .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+#dark-navigation
+  .layout-item.mobile-about
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+#dark-navigation
+  .layout-item.mobile-about
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-about .item-content:hover::after {
+    opacity: 0;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-about .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-about .item-content:hover {
+    color: #000000;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content:hover .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  #dark-navigation .layout-item.mobile-about {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-about .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  #dark-navigation .layout-item.mobile-about {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-about .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  #dark-navigation .layout-item.mobile-about {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-about .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  #dark-navigation .layout-item.mobile-about {
+    display: block;
+    top: -81px;
+    left: calc(100% - 51px + -10px);
+    width: 55px;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content {
+    white-space: normal;
+    background-size: cover;
+    --item-bgcolor-color: #f1efef;
+    --item-bgcolor-image: none;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-about .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-about .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-about
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-about .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+#dark-navigation .layout-item.mobile-works {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: -184px;
+  left: calc(100% - 56px + -484px);
+  width: 56px;
+  height: 25px;
+}
+#dark-navigation .layout-item.mobile-works .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #dddddd;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #dddddd;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+#dark-navigation .layout-item.mobile-works .item-content::after {
+  display: none;
+}
+#dark-navigation .layout-item.mobile-works .item-content .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+#dark-navigation
+  .layout-item.mobile-works
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+#dark-navigation
+  .layout-item.mobile-works
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-works .item-content:hover::after {
+    opacity: 0;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-works .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-works .item-content:hover {
+    color: #000000;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content:hover .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  #dark-navigation .layout-item.mobile-works {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-works .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  #dark-navigation .layout-item.mobile-works {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-works .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  #dark-navigation .layout-item.mobile-works {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-works .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  #dark-navigation .layout-item.mobile-works {
+    display: block;
+    top: -108px;
+    left: calc(100% - 56px + -10px);
+    width: 56px;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content {
+    white-space: normal;
+    background-size: cover;
+    --item-bgcolor-color: #f1efef;
+    --item-bgcolor-image: none;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-works .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-works .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-works
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-works .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+#dark-navigation .layout-item.mobile-contact {
+  color: #000000;
+  text-align: center;
+  z-index: 3;
+  top: -132px;
+  left: calc(100% - 89px + -484px);
+  width: 89px;
+  height: 25px;
+}
+#dark-navigation .layout-item.mobile-contact .item-content {
+  color: #000000;
+  font-size: 12px;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.55;
+  font-weight: 400;
+  border-radius: 2px 2px 2px 2px;
+  background-position: center center;
+  --item-speedhover: 0.2s;
+  transition:
+    background-color var(--item-speedhover, 0s) ease-in-out,
+    color var(--item-speedhover, 0s) ease-in-out,
+    border-color var(--item-speedhover, 0s) ease-in-out,
+    box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
+  --item-bgcolor-hover-color: #f1efef;
+  --item-bgcolor-hover-image: none;
+  --item-bordercolor-hover: #f1efef;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 0;
+  border-width: var(--item-borderwidth, 0);
+  border-style: var(--item-borderstyle, solid);
+  border-color: var(--item-bordercolor, transparent);
+}
+#dark-navigation .layout-item.mobile-contact .item-content::after {
+  display: none;
+}
+#dark-navigation .layout-item.mobile-contact .item-content .button-label {
+  transition: color var(--item-speedhover, 0s) ease-in-out;
+  color: #000000;
+}
+#dark-navigation
+  .layout-item.mobile-contact
+  .item-content
+  .button-outline::before {
+  display: none;
+}
+#dark-navigation
+  .layout-item.mobile-contact
+  .item-content
+  .button-outline::after {
+  display: none;
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-contact .item-content:hover::after {
+    opacity: 0;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content:hover {
+    animation-name: none;
+    background-color: var(
+      --item-bgcolor-hover-color,
+      var(--item-bgcolor-color, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-contact .item-content:hover {
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(
+      --item-bordercolor-hover,
+      var(--item-bordercolor, transparent)
+    );
+  }
+}
+@media (hover: hover) {
+  #dark-navigation .layout-item.mobile-contact .item-content:hover {
+    color: #000000;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content:hover
+    .button-label {
+    color: #000000;
+  }
+}
+@media screen and (max-width: 1199px) {
+  #dark-navigation .layout-item.mobile-contact {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 959px) {
+  #dark-navigation .layout-item.mobile-contact {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 639px) {
+  #dark-navigation .layout-item.mobile-contact {
+    display: block;
+    width: px;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content {
+    white-space: normal;
+    background-size: cover;
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+@media screen and (max-width: 479px) {
+  #dark-navigation .layout-item.mobile-contact {
+    display: block;
+    top: -55px;
+    left: calc(100% - 89px + -10px);
+    width: 95px;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content {
+    white-space: normal;
+    background-size: cover;
+    --item-bgcolor-color: #f1efef;
+    --item-bgcolor-image: none;
+    background-color: var(--item-bgcolor-color, transparent);
+    padding: 0;
+    border-width: var(--item-borderwidth, 0);
+    border-style: var(--item-borderstyle, solid);
+    border-color: var(--item-bordercolor, transparent);
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content::after {
+    display: none;
+  }
+  #dark-navigation .layout-item.mobile-contact .item-content .button-label {
+    overflow: visible;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::before {
+    display: none;
+  }
+  #dark-navigation
+    .layout-item.mobile-contact
+    .item-content
+    .button-outline::after {
+    display: none;
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover::after {
+      opacity: 0;
+    }
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      animation-name: none;
+      background-color: var(
+        --item-bgcolor-hover-color,
+        var(--item-bgcolor-color, transparent)
+      );
+    }
+  }
+  @media (hover: hover) {
+    #dark-navigation .layout-item.mobile-contact .item-content:hover {
+      border-style: var(--item-borderstyle, solid);
+      border-color: var(
+        --item-bordercolor-hover,
+        var(--item-bordercolor, transparent)
+      );
+    }
+  }
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+  padding: 40px 0 20px 10px;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  color: #000;
+}
+.section-heading {
+  font-weight: bold;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #999;
+  padding-bottom: 5px;
+}
+.hover-line {
+  display: block;
+  text-decoration: none;
+  color: inherit !important;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  margin-bottom: 5px;
+  transition: all 0.1s ease;
+}
+.hover-line:hover,
+.hover-line:hover:link,
+.hover-line:hover:visited {
+  background-color: #000000;
+  color: #ffffff !important;
+  padding-left: 10px;
+}
+.footer-copyright {
+  margin-top: 30px;
+}
+@media (max-width: 640px) {
+  .footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 40px 0 20px 10px;
+    gap: 5px 10px;
+  }
+
+  .footer-section {
+    display: contents;
+  }
+
+  .footer-section .section-heading {
+    grid-column: 1;
+    padding-right: 10px;
+  }
+
+  .section-heading {
+    margin: 5px 0;
+    padding-bottom: 5px;
+    padding-top: 5px;
+  }
+
+  .footer-section .hover-line {
+    grid-column: 2;
+    margin: 5px 0;
+    padding-right: 10px;
+  }
+
+  .footer-copyright {
+    grid-column: 1;
+    text-align: left;
+    margin-top: 30px;
+    font-size: 12px;
+  }
+}
