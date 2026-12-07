@@ -13,10 +13,10 @@ const entries = [
   ["open", "MENU", "open-menu", "closed", 200],
   ["faq", "FAQ", "desktop-faq"],
   ["contact", "GET IN TOUCH", "desktop-contact"],
-  ["faq", "FAQ", "mobile-faq", "open", 400],
+  ["faq", "FAQ", "mobile-faq", "open", 200],
   ["about", "ABOUT", "mobile-about", "open", 200],
-  ["works", "WORKS", "mobile-works", "open", 100],
-  ["contact", "GET IN TOUCH", "mobile-contact", "open", 300],
+  ["works", "WORKS", "mobile-works", "open", 200],
+  ["contact", "GET IN TOUCH", "mobile-contact", "open", 200],
 ];
 export default function SiteNavigation({ light = false }) {
   const [expanded, setExpanded] = useState(false);

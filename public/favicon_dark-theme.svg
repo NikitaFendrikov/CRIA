@@ -1,0 +1,20 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_474_1106)">
+<path d="M7.4572 23.6037V21.3857H2V23.6037C2 30.495 8.08089 32 9.48417 32H30.6893V26.0592H9.48417C8.39273 26.0592 7.4572 24.7918 7.4572 23.6037Z" fill="white"/>
+<mask id="stroke0_474_1106" fill="white">
+<path d="M7.4572 23.6037V21.3857H2V23.6037C2 30.495 8.08089 32 9.48417 32H30.6893V26.0592H9.48417C8.39273 26.0592 7.4572 24.7918 7.4572 23.6037Z"/>
+</mask>
+<path d="M7.4572 21.3857V23.6037C7.4572 24.7918 8.39273 26.0592 9.48417 26.0592H30.6893V32H9.48417C8.08089 32 2 30.495 2 23.6037V21.3857H7.4572Z" stroke-width="2" stroke="white" mask="url(#stroke0_474_1106)"/>
+<use xlink:href="#stroke1_474_1106" fill="white"/>
+<mask id="stroke2_474_1106" fill="white">
+<use xlink:href="#stroke1_474_1106"/>
+</mask>
+<path d="M7.4572 10.6143V8.39635C7.4572 7.20818 8.31477 5.9408 9.48417 5.9408H30.6893V-3.24249e-05H9.48417C8.08089 -3.24249e-05 2 1.50498 2 8.39635V10.6143H7.4572Z" stroke-width="2" stroke="white" mask="url(#stroke2_474_1106)"/>
+</g>
+<defs>
+<clipPath id="clip0_474_1106">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+<path id="stroke1_474_1106" d="M7.4572 8.39635V10.6143H2V8.39635C2 1.50498 8.08089 -3.24249e-05 9.48417 -3.24249e-05H30.6893V5.9408H9.48417C8.31477 5.9408 7.4572 7.20818 7.4572 8.39635Z"/>
+</defs>
+</svg>

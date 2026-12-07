@@ -100,3 +100,20 @@ nav[data-expanded="true"] [data-menu-state="closed"] {
   background: transparent;
   text-align: left;
 }
+
+/* The compact navigation uses the 320px artboard up to the next breakpoint. */
+@media (max-width: 479px) {
+  nav:is(#light-navigation, #dark-navigation) .layout-board {
+    overflow: visible;
+  }
+  nav:is(#light-navigation, #dark-navigation) .layout-item:is(.open-menu, .close-menu, .mobile-works, .mobile-about, .mobile-contact, .mobile-faq) {
+    left: auto;
+    right: 10px;
+    transition-duration: 200ms;
+  }
+  nav:is(#light-navigation, #dark-navigation) .layout-item:is(.open-menu, .close-menu) { top: 4px; }
+  nav:is(#light-navigation, #dark-navigation) .layout-item.mobile-works { top: 30px; }
+  nav:is(#light-navigation, #dark-navigation) .layout-item.mobile-about { top: 56px; }
+  nav:is(#light-navigation, #dark-navigation) .layout-item.mobile-contact { top: 82px; }
+  nav:is(#light-navigation, #dark-navigation) .layout-item.mobile-faq { top: 108px; }
+}

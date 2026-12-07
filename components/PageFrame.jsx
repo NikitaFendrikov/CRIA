@@ -107,7 +107,8 @@ export default function PageFrame({
           content="width=device-width, initial-scale=1, viewport-fit=cover"
         />
         <link rel="canonical" href={canonical} />
-        <link rel="icon" href="/media/logo-black.svg" />
+        <link key="favicon-light" rel="icon" type="image/svg+xml" media="(prefers-color-scheme: light)" href="/favicon_white-theme.svg" />
+        <link key="favicon-dark" rel="icon" type="image/svg+xml" media="(prefers-color-scheme: dark)" href="/favicon_dark-theme.svg" />
         <link rel="stylesheet" href={"/styles/" + stylesheet + ".css"} />
       </Head>
       <div data-page={stylesheet}>{children}</div>
