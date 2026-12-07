@@ -15,22 +15,22 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
@@ -75,12 +75,12 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing .layout-board,
   #section-spacing .board-overlay,
   #section-spacing .board-backdrop {
@@ -90,12 +90,12 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing .layout-board,
   #section-spacing .board-overlay,
   #section-spacing .board-backdrop {
@@ -133,7 +133,7 @@
 }
 
 /* Responsive heading size */
-@media (max-width: 960px) {
+@media (max-width: 1023px) {
   .grid-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -166,7 +166,7 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-2 .layout-board,
   #section-spacing-2 .board-overlay,
   #section-spacing-2 .board-backdrop {
@@ -176,7 +176,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-2 .layout-board,
   #section-spacing-2 .board-overlay,
   #section-spacing-2 .board-backdrop {
@@ -186,7 +186,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing-2 .layout-board,
   #section-spacing-2 .board-overlay,
   #section-spacing-2 .board-backdrop {
@@ -196,7 +196,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing-2 .layout-board,
   #section-spacing-2 .board-overlay,
   #section-spacing-2 .board-backdrop {
@@ -264,7 +264,7 @@
 }
 
 /* Responsive */
-@media (max-width: 960px) {
+@media (max-width: 1023px) {
   .grid-layout {
     grid-template-columns: 1fr 1fr;
   }
@@ -293,7 +293,7 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1699px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-3 .layout-board,
   #section-spacing-3 .board-overlay,
   #section-spacing-3 .board-backdrop {
@@ -303,7 +303,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-3 .layout-board,
   #section-spacing-3 .board-overlay,
   #section-spacing-3 .board-backdrop {
@@ -313,7 +313,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-3 .layout-board,
   #section-spacing-3 .board-overlay,
   #section-spacing-3 .board-backdrop {
@@ -323,7 +323,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing-3 .layout-board,
   #section-spacing-3 .board-overlay,
   #section-spacing-3 .board-backdrop {
@@ -333,7 +333,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing-3 .layout-board,
   #section-spacing-3 .board-overlay,
   #section-spacing-3 .board-backdrop {

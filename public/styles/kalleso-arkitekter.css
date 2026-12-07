@@ -15,22 +15,22 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #loading-screen .board-backdrop {
     background-attachment: scroll;
   }
@@ -79,22 +79,22 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #project-hero .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #project-hero .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #project-hero .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #project-hero .board-backdrop {
     background-attachment: scroll;
   }
@@ -117,22 +117,22 @@
     border-color var(--item-speedhover, 0s) ease-in-out,
     box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #project-hero .layout-item.cover-media {
     display: table;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #project-hero .layout-item.cover-media {
     display: table;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #project-hero .layout-item.cover-media {
     display: table;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #project-hero .layout-item.cover-media {
     display: table;
     top: -132px;
@@ -167,7 +167,7 @@
     var(--item-shadow-text-blur, 0px)
     rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #project-hero .layout-item.project-client {
     display: table;
     width: px;
@@ -177,7 +177,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #project-hero .layout-item.project-client {
     display: table;
     width: px;
@@ -187,7 +187,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #project-hero .layout-item.project-client {
     display: table;
     width: px;
@@ -197,7 +197,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #project-hero .layout-item.project-client {
     display: table;
     width: 286px;
@@ -235,7 +235,7 @@
     var(--item-shadow-text-blur, 0px)
     rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #project-hero .layout-item.project-location {
     display: table;
     width: px;
@@ -246,7 +246,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #project-hero .layout-item.project-location {
     display: table;
     width: px;
@@ -257,7 +257,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #project-hero .layout-item.project-location {
     display: table;
     width: px;
@@ -268,7 +268,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #project-hero .layout-item.project-location {
     display: table;
     width: 286px;
@@ -308,22 +308,22 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .board-backdrop {
     background-attachment: scroll;
   }
@@ -346,22 +346,22 @@
     border-color var(--item-speedhover, 0s) ease-in-out,
     box-shadow var(--item-shadowshoverspeed, 0.2s) ease-in-out;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .layout-item.cover-media {
     display: table;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .layout-item.cover-media {
     display: table;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .layout-item.cover-media {
     display: table;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .layout-item.cover-media {
     display: table;
     top: 0px;
@@ -396,7 +396,7 @@
     var(--item-shadow-text-blur, 0px)
     rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .layout-item.project-client {
     display: table;
     width: px;
@@ -407,7 +407,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .layout-item.project-client {
     display: table;
     width: px;
@@ -418,7 +418,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .layout-item.project-client {
     display: table;
     width: px;
@@ -429,7 +429,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .layout-item.project-client {
     display: table;
     top: calc(550px - 25px + -20px);
@@ -474,7 +474,7 @@
     var(--item-shadow-text-blur, 0px)
     rgba(var(--item-shadow-text-color), var(--item-shadow-text-opacity, 100%));
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .layout-item.project-location {
     display: table;
     width: px;
@@ -485,7 +485,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #mobile-project-hero .layout-item.project-location {
     display: table;
     width: px;
@@ -496,7 +496,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .layout-item.project-location {
     display: table;
     width: px;
@@ -507,7 +507,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #mobile-project-hero .layout-item.project-location {
     display: table;
     top: calc(550px - 25px + -20px);
@@ -533,7 +533,7 @@
   opacity: 1;
 }
 
-@media (max-width: 980px) {
+@media (max-width: 1023px) {
   .desktop-layout {
     display: none !important;
   }
@@ -556,12 +556,12 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing .layout-board,
   #section-spacing .board-overlay,
   #section-spacing .board-backdrop {
@@ -571,7 +571,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing .layout-board,
   #section-spacing .board-overlay,
   #section-spacing .board-backdrop {
@@ -581,7 +581,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing .layout-board,
   #section-spacing .board-overlay,
   #section-spacing .board-backdrop {
@@ -606,12 +606,12 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-2 .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-2 .layout-board,
   #section-spacing-2 .board-overlay,
   #section-spacing-2 .board-backdrop {
@@ -621,12 +621,12 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing-2 .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing-2 .layout-board,
   #section-spacing-2 .board-overlay,
   #section-spacing-2 .board-backdrop {
@@ -651,12 +651,12 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-3 .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-3 .layout-board,
   #section-spacing-3 .board-overlay,
   #section-spacing-3 .board-backdrop {
@@ -666,12 +666,12 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing-3 .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing-3 .layout-board,
   #section-spacing-3 .board-overlay,
   #section-spacing-3 .board-backdrop {
@@ -696,12 +696,12 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-4 .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-4 .layout-board,
   #section-spacing-4 .board-overlay,
   #section-spacing-4 .board-backdrop {
@@ -711,7 +711,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing-4 .layout-board,
   #section-spacing-4 .board-overlay,
   #section-spacing-4 .board-backdrop {
@@ -721,7 +721,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing-4 .layout-board,
   #section-spacing-4 .board-overlay,
   #section-spacing-4 .board-backdrop {
@@ -732,7 +732,7 @@
   }
 }
 
-@media (max-width: 980px) {
+@media (max-width: 1023px) {
   .desktop-layout {
     display: none !important;
   }
@@ -778,7 +778,7 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
-@media screen and (max-width: 1199px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-5 .layout-board,
   #section-spacing-5 .board-overlay,
   #section-spacing-5 .board-backdrop {
@@ -788,7 +788,7 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 959px) {
+@media screen and (max-width: 1023px) {
   #section-spacing-5 .layout-board,
   #section-spacing-5 .board-overlay,
   #section-spacing-5 .board-backdrop {
@@ -798,12 +798,12 @@
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 639px) {
+@media screen and (max-width: 767px) {
   #section-spacing-5 .board-backdrop {
     background-attachment: scroll;
   }
 }
-@media screen and (max-width: 479px) {
+@media screen and (max-width: 767px) {
   #section-spacing-5 .layout-board,
   #section-spacing-5 .board-overlay,
   #section-spacing-5 .board-backdrop {

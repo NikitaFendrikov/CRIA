@@ -84,12 +84,12 @@ nav[data-expanded="true"] [data-menu-state="closed"] {
   opacity: 0;
   pointer-events: none;
 }
-@media (min-width: 981px) {
+@media (min-width: 1024px) {
   .mobile-section {
     display: none !important;
   }
 }
-@media (max-width: 980px) {
+@media (max-width: 1023px) {
   .desktop-section {
     display: none !important;
   }
@@ -101,8 +101,8 @@ nav[data-expanded="true"] [data-menu-state="closed"] {
   text-align: left;
 }
 
-/* The compact navigation uses the 320px artboard up to the next breakpoint. */
-@media (max-width: 479px) {
+/* The compact navigation uses the mobile layout below the tablet breakpoint. */
+@media (max-width: 767px) {
   nav:is(#light-navigation, #dark-navigation) .layout-board {
     overflow: visible;
   }
