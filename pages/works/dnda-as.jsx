@@ -23,7 +23,7 @@ export default function DndaAsPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover src="/media/portfolio/works-03.jpg" />
+              <ProjectCover src="https://cdn.sanity.io/images/aiutoffh/content/424a7f41552eae4c31ab0ae87cc598e326a7cddd-4000x2995.jpg?w=2560&auto=format" />
             </div>
           </div>
           <div className="layout-item project-client item-text">
@@ -38,7 +38,7 @@ export default function DndaAsPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover mobile src="/media/portfolio/home-04.jpg" />
+              <ProjectCover mobile src="https://cdn.sanity.io/images/aiutoffh/content/424a7f41552eae4c31ab0ae87cc598e326a7cddd-4000x2995.jpg?w=1280&auto=format" />
             </div>
           </div>
           <div className="layout-item project-client item-text">
@@ -61,7 +61,7 @@ export default function DndaAsPage() {
         >
           <div
             style={{
-              gridColumn: "span 4",
+              gridColumn: "span 5",
               paddingTop: "15px",
               paddingBottom: "15px",
               fontSize: "16px",
@@ -119,7 +119,7 @@ export default function DndaAsPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/dnda-as-01.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/1a89dda95dab35be1ebb47d54b9d56233f3469aa-4000x2995.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -144,7 +144,7 @@ export default function DndaAsPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/dnda-as-02.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/1a89dda95dab35be1ebb47d54b9d56233f3469aa-4000x2995.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -224,7 +224,7 @@ export default function DndaAsPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/dnda-as-03.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/04d9e4ea7c0b6fec806ca6a69665a67a6b962dca-4000x2593.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -249,7 +249,7 @@ export default function DndaAsPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/dnda-as-04.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/04d9e4ea7c0b6fec806ca6a69665a67a6b962dca-4000x2593.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}

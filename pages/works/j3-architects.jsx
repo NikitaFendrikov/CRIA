@@ -23,7 +23,7 @@ export default function J3ArchitectsPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover src="/media/portfolio/works-01.jpg" />
+              <ProjectCover src="https://cdn.sanity.io/images/aiutoffh/content/e5bd80f94369ddb2b8ad6dd20da14a5eb186e9c4-4000x2250.jpg?w=2560&auto=format" />
             </div>
           </div>
           <div className="layout-item project-client item-text">
@@ -38,7 +38,7 @@ export default function J3ArchitectsPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover mobile src="/media/portfolio/home-03.jpg" />
+              <ProjectCover mobile src="https://cdn.sanity.io/images/aiutoffh/content/e5bd80f94369ddb2b8ad6dd20da14a5eb186e9c4-4000x2250.jpg?w=1280&auto=format" />
             </div>
           </div>
           <div className="layout-item project-client item-text">
@@ -61,7 +61,7 @@ export default function J3ArchitectsPage() {
         >
           <div
             style={{
-              gridColumn: "span 4",
+              gridColumn: "span 5",
               paddingTop: "15px",
               paddingBottom: "15px",
               fontSize: "16px",
@@ -119,7 +119,7 @@ export default function J3ArchitectsPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/j3-architects-01.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/fe8ec8e48a8737753efea259722805e932d5d8bd-4000x2250.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -144,7 +144,7 @@ export default function J3ArchitectsPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/j3-architects-02.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/fe8ec8e48a8737753efea259722805e932d5d8bd-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}

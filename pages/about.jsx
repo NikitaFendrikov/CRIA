@@ -51,7 +51,7 @@ export default function AboutPage() {
             }}
           >
             <img
-              src={"/media/portfolio/about-01.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/533e086a742858f0d8a82fce784515630932d063-4000x2250.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -75,7 +75,7 @@ export default function AboutPage() {
             }}
           >
             <img
-              src={"/media/portfolio/about-02.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/533e086a742858f0d8a82fce784515630932d063-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -89,7 +89,7 @@ export default function AboutPage() {
           <div className="gallery-item-desktop">
             <div className="gallery-image gallery-image-desktop">
               <img
-                src={"/media/portfolio/about-03.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/4887b8c658d14e1cf49c282e323c850a346dec91-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
               />
@@ -109,7 +109,7 @@ export default function AboutPage() {
           <div className="gallery-item-mobile">
             <div className="gallery-image gallery-image-mobile">
               <img
-                src={"/media/portfolio/about-03.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/4887b8c658d14e1cf49c282e323c850a346dec91-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
               />

@@ -117,3 +117,58 @@ nav[data-expanded="true"] [data-menu-state="closed"] {
   nav:is(#light-navigation, #dark-navigation) .layout-item.mobile-contact { top: 82px; }
   nav:is(#light-navigation, #dark-navigation) .layout-item.mobile-faq { top: 108px; }
 }
+
+.project-card-media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .project-card-media {
+    aspect-ratio: auto;
+    height: 450px;
+  }
+
+  [data-page] #mobile-project-hero .layout-board {
+    display: grid;
+    grid-template-columns: max-content max-content 1fr;
+    align-items: end;
+    column-gap: 20px;
+    padding: 0 10px 20px;
+    box-sizing: border-box;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    min-height: 0;
+  }
+  [data-page] #mobile-project-hero .layout-item.item-text {
+    grid-row: 1;
+    position: relative;
+    inset: auto;
+    width: max-content;
+  }
+  [data-page] #mobile-project-hero .layout-item.project-location {
+    grid-column: 1;
+  }
+  [data-page] #mobile-project-hero .layout-item.project-client {
+    grid-column: 2;
+  }
+  [data-page] #mobile-project-hero .layout-item.item-text .item-content {
+    white-space: nowrap;
+  }
+  [data-page] #mobile-project-hero .layout-item.cover-shade {
+    position: relative;
+    inset: auto;
+    grid-area: 1 / 1 / 2 / 3;
+    width: auto;
+    margin: 0 -10px -20px;
+  }
+  #mobile-project-hero .mobile-cover {
+    background-position: center;
+  }
+  [data-page]:has(#mobile-project-hero) .mobile-layout div:has(> img) {
+    width: 100%;
+    height: auto !important; /* Gallery frames have inline vh heights on phones. */
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+    overflow: hidden;
+  }
+}

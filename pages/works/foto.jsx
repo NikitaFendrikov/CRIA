@@ -23,7 +23,7 @@ export default function FotoPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover src="/media/portfolio/foto-01.jpg" />
+              <ProjectCover src="https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=2560&auto=format" />
             </div>
           </div>
           <div className="layout-item project-client item-text">
@@ -38,7 +38,7 @@ export default function FotoPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover mobile src="/media/portfolio/foto-02.jpg" />
+              <ProjectCover mobile src="https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=1440&auto=format" />
             </div>
           </div>
           <div className="layout-item project-client item-text">
@@ -118,7 +118,7 @@ export default function FotoPage() {
             }}
           >
             <img
-              src={"/media/portfolio/foto-03.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/a736f53a6c695e439e5de3e302747ad8329c581a-6000x4000.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -142,7 +142,7 @@ export default function FotoPage() {
             }}
           >
             <img
-              src={"/media/portfolio/foto-04.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/a736f53a6c695e439e5de3e302747ad8329c581a-6000x4000.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -158,7 +158,7 @@ export default function FotoPage() {
           <div className="gallery-item-desktop">
             <div className="gallery-image gallery-image-desktop">
               <img
-                src={"/media/portfolio/foto-05.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/749a19e1313ec00786716715dba32241cc7d40af-6000x4000.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
               />
@@ -178,7 +178,7 @@ export default function FotoPage() {
           <div className="gallery-item-mobile">
             <div className="gallery-image gallery-image-mobile">
               <img
-                src={"/media/portfolio/foto-05.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/749a19e1313ec00786716715dba32241cc7d40af-6000x4000.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
               />
@@ -258,7 +258,7 @@ export default function FotoPage() {
           >
             <div style={{ height: "100%" }}>
               <img
-                src={"/media/portfolio/foto-06.png"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/e4644822294796d1a6c40d76b30412fa846e989c-4000x2664.png?w=1440&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -273,7 +273,7 @@ export default function FotoPage() {
             }}
           >
             <img
-              src={"/media/portfolio/foto-07.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/0d5e62aaf8734b760a5c6399c9fdccb5ff77bb17-4000x2250.jpg?w=1440&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -297,7 +297,7 @@ export default function FotoPage() {
             }}
           >
             <img
-              src={"/media/portfolio/foto-08.png"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/e4644822294796d1a6c40d76b30412fa846e989c-4000x2664.png?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -314,7 +314,7 @@ export default function FotoPage() {
             }}
           >
             <img
-              src={"/media/portfolio/foto-09.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/0d5e62aaf8734b760a5c6399c9fdccb5ff77bb17-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}

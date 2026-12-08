@@ -50,7 +50,7 @@ export default function WorksPage() {
           >
             <div style={{ height: "80vh" }}>
               <img
-                src={"/media/portfolio/works-01.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/e5bd80f94369ddb2b8ad6dd20da14a5eb186e9c4-4000x2250.jpg?w=2560&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -92,9 +92,9 @@ export default function WorksPage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "50vh" }}>
+            <div className="project-card-media">
               <img
-                src={"/media/portfolio/works-01.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/e5bd80f94369ddb2b8ad6dd20da14a5eb186e9c4-4000x2250.jpg?w=2560&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -141,7 +141,7 @@ export default function WorksPage() {
           >
             <div style={{ height: "40vh" }}>
               <img
-                src={"/media/portfolio/about-03.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/4887b8c658d14e1cf49c282e323c850a346dec91-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -175,7 +175,7 @@ export default function WorksPage() {
             <div style={{ height: "40vh" }}>
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-02.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -208,7 +208,7 @@ export default function WorksPage() {
           >
             <div style={{ height: "40vh" }}>
               <img
-                src={"/media/portfolio/works-02.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/cacfd9a1af95d0ec5b8276a62d7611e501eaa811-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -250,9 +250,9 @@ export default function WorksPage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "30vh" }}>
+            <div className="project-card-media">
               <img
-                src={"/media/portfolio/about-03.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/4887b8c658d14e1cf49c282e323c850a346dec91-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -284,10 +284,10 @@ export default function WorksPage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "30vh" }}>
+            <div className="project-card-media">
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-02.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -319,9 +319,9 @@ export default function WorksPage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "30vh" }}>
+            <div className="project-card-media">
               <img
-                src={"/media/portfolio/works-02.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/cacfd9a1af95d0ec5b8276a62d7611e501eaa811-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -368,7 +368,7 @@ export default function WorksPage() {
           >
             <div style={{ height: "80vh" }}>
               <img
-                src={"/media/portfolio/works-03.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/424a7f41552eae4c31ab0ae87cc598e326a7cddd-4000x2995.jpg?w=2560&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -410,9 +410,9 @@ export default function WorksPage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "50vh" }}>
+            <div className="project-card-media">
               <img
-                src={"/media/portfolio/home-04.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/424a7f41552eae4c31ab0ae87cc598e326a7cddd-4000x2995.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}

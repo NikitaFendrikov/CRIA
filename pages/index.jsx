@@ -25,7 +25,7 @@ export default function HomePage() {
               <a className="desktop-wrapper" href="/works/kalleso-arkitekter">
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-01.jpg"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/4887b8c658d14e1cf49c282e323c850a346dec91-4000x2250.jpg?w=1920&auto=format"}
                   alt="Art Museum"
                   loading="lazy"
                 />
@@ -90,7 +90,7 @@ export default function HomePage() {
             <div style={{ height: "40vh" }}>
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-02.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -124,7 +124,7 @@ export default function HomePage() {
             <div style={{ height: "40vh" }}>
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-03.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/e5bd80f94369ddb2b8ad6dd20da14a5eb186e9c4-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -158,7 +158,7 @@ export default function HomePage() {
             <div style={{ height: "40vh" }}>
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-04.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/424a7f41552eae4c31ab0ae87cc598e326a7cddd-4000x2995.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -200,10 +200,10 @@ export default function HomePage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "30vh" }}>
+            <div className="project-card-media">
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-02.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -235,10 +235,10 @@ export default function HomePage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "30vh" }}>
+            <div className="project-card-media">
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-03.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/e5bd80f94369ddb2b8ad6dd20da14a5eb186e9c4-4000x2250.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -270,10 +270,10 @@ export default function HomePage() {
               color: "inherit",
             }}
           >
-            <div style={{ height: "30vh" }}>
+            <div className="project-card-media">
               <img
                 className="fade-image"
-                src={"/media/portfolio/home-04.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/424a7f41552eae4c31ab0ae87cc598e326a7cddd-4000x2995.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -331,7 +331,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-05.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/1e6f8eece1c6dc7e838a8d9c30b87471cad00a53-1536x1024.png"}
                   alt="Partner 1"
                   loading="lazy"
                   style={{
@@ -355,7 +355,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-06.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/6780318705fb632b5e099f81baca1181b7310d57-1536x1024.png"}
                   alt="Partner 2"
                   loading="lazy"
                   style={{
@@ -379,7 +379,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-07.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/fa9cced02a7bd2ebba9995f321060b96a6b3f1c0-1536x1024.png"}
                   alt="Partner 3"
                   loading="lazy"
                   style={{
@@ -403,7 +403,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-08.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/f6f482aa6a8b907613f057e76d32b9d9ca9dbc4c-1536x1024.png"}
                   alt="Partner 4"
                   loading="lazy"
                   style={{
@@ -427,7 +427,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-09.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/7a33d6cec98a3f0cb35a9d96d6e151dac01c20bc-1536x1024.png"}
                   alt="Partner 5"
                   loading="lazy"
                   style={{
@@ -451,7 +451,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-10.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/2c31d60e9378bd2b897f8e1d972518b6b730a9d4-1843x1024.png"}
                   alt="Partner 6"
                   loading="lazy"
                   style={{
@@ -475,7 +475,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-11.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/b7d8f14ed40385d3c8af38606479c3004d5b4c12-1536x1024.png"}
                   alt="Partner 7"
                   loading="lazy"
                   style={{
@@ -509,7 +509,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-05.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/1e6f8eece1c6dc7e838a8d9c30b87471cad00a53-1536x1024.png"}
                   alt="Partner 1"
                   loading="lazy"
                   style={{
@@ -537,7 +537,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-06.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/6780318705fb632b5e099f81baca1181b7310d57-1536x1024.png"}
                   alt="Partner 2"
                   loading="lazy"
                   style={{
@@ -565,7 +565,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-07.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/fa9cced02a7bd2ebba9995f321060b96a6b3f1c0-1536x1024.png"}
                   alt="Partner 3"
                   loading="lazy"
                   style={{
@@ -593,7 +593,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-08.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/f6f482aa6a8b907613f057e76d32b9d9ca9dbc4c-1536x1024.png"}
                   alt="Partner 4"
                   loading="lazy"
                   style={{
@@ -621,7 +621,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-09.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/7a33d6cec98a3f0cb35a9d96d6e151dac01c20bc-1536x1024.png"}
                   alt="Partner 5"
                   loading="lazy"
                   style={{
@@ -649,7 +649,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-10.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/2c31d60e9378bd2b897f8e1d972518b6b730a9d4-1843x1024.png"}
                   alt="Partner 6"
                   loading="lazy"
                   style={{
@@ -677,7 +677,7 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"/media/portfolio/home-11.png"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/b7d8f14ed40385d3c8af38606479c3004d5b4c12-1536x1024.png"}
                   alt="Partner 7"
                   loading="lazy"
                   style={{

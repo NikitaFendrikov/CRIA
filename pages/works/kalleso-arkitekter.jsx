@@ -23,7 +23,7 @@ export default function KallesoArkitekterPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover src="/media/portfolio/kalleso-arkitekter-01.jpg" />
+              <ProjectCover src="https://cdn.sanity.io/images/aiutoffh/content/4887b8c658d14e1cf49c282e323c850a346dec91-4000x2250.jpg?w=2560&auto=format" />
             </div>
           </div>
           <div className="layout-item project-client item-text">
@@ -40,7 +40,8 @@ export default function KallesoArkitekterPage() {
             <div className="item-content">
               <ProjectCover
                 mobile
-                src="/media/portfolio/kalleso-arkitekter-02.jpg"
+                tabletSrc="https://cdn.sanity.io/images/aiutoffh/content/4887b8c658d14e1cf49c282e323c850a346dec91-4000x2250.jpg?w=1920&auto=format"
+                src="https://cdn.sanity.io/images/aiutoffh/content/3f08c3e181525c065712b18f61ba79478ace969f-2250x3000.jpg?w=980&auto=format"
               />
             </div>
           </div>
@@ -121,7 +122,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/kalleso-arkitekter-03.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/d5d5d4ccecce00b9d5a4311b80ec84267e1985d4-4000x2250.jpg?w=1440&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -139,7 +140,7 @@ export default function KallesoArkitekterPage() {
           >
             <div style={{ height: "60%" }}>
               <img
-                src={"/media/portfolio/kalleso-arkitekter-04.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/ca764f3139ecfab57f8b8ab7ef9ad48281e99eff-4000x2250.jpg?w=980&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ width: "100%", objectFit: "cover" }}
@@ -165,7 +166,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/kalleso-arkitekter-05.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/d5d5d4ccecce00b9d5a4311b80ec84267e1985d4-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -182,7 +183,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/kalleso-arkitekter-06.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/ca764f3139ecfab57f8b8ab7ef9ad48281e99eff-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -261,7 +262,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/about-01.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/533e086a742858f0d8a82fce784515630932d063-4000x2250.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -285,7 +286,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/about-02.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/533e086a742858f0d8a82fce784515630932d063-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -316,7 +317,7 @@ export default function KallesoArkitekterPage() {
           >
             <div style={{ height: "60%" }}>
               <img
-                src={"/media/portfolio/kalleso-arkitekter-07.jpg"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/7ac3cfd17d8b20055ca6bf3809529fd6bb959e43-4000x2250.jpg?w=960&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ width: "100%", objectFit: "cover" }}
@@ -332,7 +333,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/kalleso-arkitekter-08.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/6c6b597f45cd1c0442e27a8988274b02c988d000-3989x2250.jpg?w=1440&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -357,7 +358,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/kalleso-arkitekter-09.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/7ac3cfd17d8b20055ca6bf3809529fd6bb959e43-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -374,7 +375,7 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
-              src={"/media/portfolio/kalleso-arkitekter-10.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/6c6b597f45cd1c0442e27a8988274b02c988d000-3989x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}

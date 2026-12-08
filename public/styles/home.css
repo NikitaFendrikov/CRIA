@@ -3316,7 +3316,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 1023px) {
   #featured-project .layout-item.project-client {
     display: table;
     top: auto;
@@ -3576,7 +3576,7 @@
     }
   }
 }
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 1023px) {
   #featured-project .layout-item.explore-link {
     display: block;
     top: auto;
@@ -3693,7 +3693,7 @@
     background-size: cover;
   }
 }
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 1023px) {
   #featured-project .layout-item.project-location {
     display: table;
     top: auto;
@@ -3731,7 +3731,13 @@
 .fade-image.loaded {
   opacity: 1;
 }
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 1023px) {
+  .desktop-wrapper img {
+    max-height: calc(100vh - 160px);
+    object-fit: contain;
+  }
+}
+@media (min-width: 1024px) {
   .desktop-wrapper img {
     width: 50vw;
   }

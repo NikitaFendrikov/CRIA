@@ -8,6 +8,7 @@ export default function PageFrame({
   canonical,
   stylesheet,
   shareImage,
+  navigationBoundary,
   children,
 }) {
   useEffect(() => {
@@ -50,12 +51,16 @@ export default function PageFrame({
 
     const light = document.getElementById("light-navigation");
     const dark = document.getElementById("dark-navigation");
-    const boundary = document.getElementById("section-spacing");
-    let darkVisible = false;
+    const boundary = document.getElementById(navigationBoundary ?? "section-spacing");
+    let darkVisible;
     const updateNavigation = () => {
       const next = boundary.getBoundingClientRect().top <= 0;
       if (next === darkVisible) return;
       darkVisible = next;
+      if (!light) {
+        dark.dataset.pastHero = String(next);
+        return;
+      }
       light.inert = next;
       dark.inert = !next;
       gsap.to(light, {
@@ -73,9 +78,9 @@ export default function PageFrame({
         overwrite: true,
       });
     };
-    if (light && dark && boundary) {
-      dark.inert = true;
+    if (dark && boundary && (light || navigationBoundary)) {
       updateNavigation();
+      window.addEventListener("resize", updateNavigation, options);
       window.addEventListener("scroll", updateNavigation, {
         ...options,
         passive: true,
@@ -87,7 +92,7 @@ export default function PageFrame({
       clearTimeout(fallback);
       document.body.style.overflow = "";
     };
-  }, [stylesheet]);
+  }, [stylesheet, navigationBoundary]);
 
   return (
     <>

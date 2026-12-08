@@ -15,6 +15,7 @@ export default function RevePartnersPage() {
       }
       canonical="https://cria.team/works/reve-partners"
       stylesheet="reve-partners"
+      navigationBoundary="editorial-content"
       shareImage="/media/share-reve-partners.jpg"
     >
       <LoadingCurtain />
@@ -23,7 +24,7 @@ export default function RevePartnersPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover src="/media/portfolio/reve-partners-01.jpg" />
+              <ProjectCover src="https://cdn.sanity.io/images/aiutoffh/content/cacfd9a1af95d0ec5b8276a62d7611e501eaa811-4000x2250.jpg?w=2560&auto=format" />
             </div>
           </div>
           <div className="layout-item cover-shade item-shape">
@@ -41,7 +42,7 @@ export default function RevePartnersPage() {
         <LayoutBoard>
           <div className="layout-item cover-media item-html">
             <div className="item-content">
-              <ProjectCover mobile src="/media/portfolio/works-02.jpg" />
+              <ProjectCover mobile src="https://cdn.sanity.io/images/aiutoffh/content/cacfd9a1af95d0ec5b8276a62d7611e501eaa811-4000x2250.jpg?w=1280&auto=format" />
             </div>
           </div>
           <div className="layout-item cover-shade item-shape">
@@ -125,7 +126,7 @@ export default function RevePartnersPage() {
           >
             <img
               className="fade-image loaded"
-              src={"/media/portfolio/reve-partners-02.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/227351c8b72c60e59cc91c14e564934ca14fa452-4000x2250.jpg?w=1440&amp;auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -145,7 +146,7 @@ export default function RevePartnersPage() {
               <div style={{ height: "60%" }}>
                 <img
                   className="fade-image loaded"
-                  src={"/media/portfolio/reve-partners-03.jpg"}
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/573e200d9826486c1bc0da00eae0174aa36f8ccf-4000x2250.jpg?w=960&amp;auto=format"}
                   alt="Описание изображения"
                   loading="lazy"
                   style={{ width: "100%", objectFit: "cover" }}
@@ -173,7 +174,7 @@ export default function RevePartnersPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/reve-partners-04.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/227351c8b72c60e59cc91c14e564934ca14fa452-4000x2250.jpg?w=1280&amp;auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -191,7 +192,7 @@ export default function RevePartnersPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/reve-partners-05.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/573e200d9826486c1bc0da00eae0174aa36f8ccf-4000x2250.jpg?w=1280&amp;auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -271,7 +272,7 @@ export default function RevePartnersPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/reve-partners-06.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/276f1301e9c606ff7b36c65d424308b2733772b0-4000x2250.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -296,7 +297,7 @@ export default function RevePartnersPage() {
           >
             <img
               className="fade-image"
-              src={"/media/portfolio/reve-partners-07.jpg"}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/276f1301e9c606ff7b36c65d424308b2733772b0-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
               style={{ height: "100%", width: "100%", objectFit: "cover" }}

@@ -448,6 +448,8 @@
 @media screen and (max-width: 767px) {
   #mobile-project-hero .layout-item.cover-shade {
     display: table;
+    top: auto;
+    bottom: 0;
     width: 320px;
     border-radius: 0px 0px 0px 0px;
   }
@@ -841,3 +843,19 @@
     background-attachment: scroll;
   }
 }
+[data-page="reve-partners"] #dark-navigation .brand-image {
+  transition: filter 0.4s ease-out;
+}
+[data-page="reve-partners"] #dark-navigation:not([data-past-hero="true"]) .brand-image {
+  filter: invert(1);
+}
+[data-page="reve-partners"] #dark-navigation:not([data-past-hero="true"]) .item-button .item-content {
+  --item-bgcolor-color: transparent;
+  --item-bgcolor-hover-color: #222222;
+  --item-bordercolor-hover: #222222;
+  color: #ffffff;
+}
+[data-page="reve-partners"] #dark-navigation:not([data-past-hero="true"]) .layout-item.item-button .item-content .button-label {
+  color: #ffffff;
+}
+
