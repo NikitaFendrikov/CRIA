@@ -197,7 +197,7 @@ export default function WorksPage() {
             </div>
           </a>
           <a
-            href="/works/reve-partners"
+            href="/solvinkeln-fastigheter"
             style={{
               gridColumn: "span 4",
               display: "flex",
@@ -208,15 +208,15 @@ export default function WorksPage() {
           >
             <div style={{ height: "40vh" }}>
               <img
-                src={"https://cdn.sanity.io/images/aiutoffh/content/cacfd9a1af95d0ec5b8276a62d7611e501eaa811-4000x2250.jpg?w=1280&auto=format"}
-                alt="Описание изображения"
+                src={"https://cdn.sanity.io/images/aiutoffh/content/ecd3768f2d3a2971f3cc0abf1998dfd6370fe4a5-4000x2505.jpg?w=1280&auto=format"}
+                alt="Kitchen in Storskogen, Sweden"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
               />
             </div>
             <div style={{ marginTop: "10px" }}>
               <div style={{ fontSize: "12px", fontWeight: "700" }}>
-                {"LOS-ANGELES, CA"}
+                {"STORSKOGEN, SWEDEN"}
               </div>
               <div
                 style={{
@@ -225,7 +225,7 @@ export default function WorksPage() {
                   marginTop: "5px",
                 }}
               >
-                {"REVE PARTNERS"}
+                {"SOLVINKELN FASTIGHETER"}
               </div>
             </div>
           </a>
@@ -309,7 +309,7 @@ export default function WorksPage() {
             </div>
           </a>
           <a
-            href="/works/reve-partners"
+            href="/solvinkeln-fastigheter"
             style={{
               gridColumn: "span 12",
               display: "flex",
@@ -321,15 +321,15 @@ export default function WorksPage() {
           >
             <div className="project-card-media">
               <img
-                src={"https://cdn.sanity.io/images/aiutoffh/content/cacfd9a1af95d0ec5b8276a62d7611e501eaa811-4000x2250.jpg?w=1280&auto=format"}
-                alt="Описание изображения"
+                src={"https://cdn.sanity.io/images/aiutoffh/content/ecd3768f2d3a2971f3cc0abf1998dfd6370fe4a5-4000x2505.jpg?w=1280&auto=format"}
+                alt="Kitchen in Storskogen, Sweden"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
               />
             </div>
             <div style={{ marginTop: "10px" }}>
               <div style={{ fontSize: "12px", fontWeight: "700" }}>
-                {"LOS-ANGELES, CA"}
+                {"STORSKOGEN, SWEDEN"}
               </div>
               <div
                 style={{
@@ -338,7 +338,7 @@ export default function WorksPage() {
                   marginTop: "5px",
                 }}
               >
-                {"REVE PARTNERS"}
+                {"SOLVINKELN FASTIGHETER"}
               </div>
             </div>
           </a>
