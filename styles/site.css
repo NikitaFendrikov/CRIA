@@ -172,3 +172,30 @@ nav[data-expanded="true"] [data-menu-state="closed"] {
     overflow: hidden;
   }
 }
+
+[data-page="foto"] :is(#project-hero, #mobile-project-hero) .layout-item.cover-shade {
+  display: block;
+  background: rgb(0 0 0 / 40%);
+  pointer-events: none;
+  z-index: 4;
+}
+[data-page="foto"] :is(#project-hero, #mobile-project-hero) .layout-item.item-text {
+  z-index: 5;
+}
+[data-page="foto"] #project-hero .layout-item.cover-shade {
+  top: calc(50vh - 35px);
+  left: 0;
+  width: 204px;
+  height: 70px;
+}
+[data-page="foto"] #mobile-project-hero .layout-item.cover-shade {
+  height: 65px;
+}
+@media (max-width: 767px) {
+  [data-page="foto"] #mobile-project-hero .layout-item.cover-shade {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: min(362px, 100%);
+  }
+}
