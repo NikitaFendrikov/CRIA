@@ -175,7 +175,7 @@ export default function WorksPage() {
             <div style={{ height: "40vh" }}>
               <img
                 className="fade-image"
-                src={"https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=1280&auto=format"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/cc1ab9e5ab4828cbf7331637e03677ffbe8c8f48-4000x2667.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
@@ -287,7 +287,7 @@ export default function WorksPage() {
             <div className="project-card-media">
               <img
                 className="fade-image"
-                src={"https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg?w=1280&auto=format"}
+                src={"https://cdn.sanity.io/images/aiutoffh/content/cc1ab9e5ab4828cbf7331637e03677ffbe8c8f48-4000x2667.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
                 style={{ height: "100%", width: "100%", objectFit: "cover" }}
