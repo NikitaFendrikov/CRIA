@@ -272,10 +272,15 @@
 }
 
 .gallery-image-desktop {
-  /* убрано фиксированное height */
+  position: relative;
+  flex: 1;
+  /* Reserve the 170px top spacer, 10px grid inset and 40px below. */
+  min-height: calc(100vh - 220px);
 }
 
 .gallery-image-desktop img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -286,13 +291,14 @@
 }
 
 .right-text {
+  justify-content: center;
+  padding-block: 20px;
   grid-column: span 4;
   display: flex;
   flex-direction: column;
 }
 
 .text-content {
-  padding-top: 150px;
   font-size: 16px;
   line-height: 1.4;
 }
