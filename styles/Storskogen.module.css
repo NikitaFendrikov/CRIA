@@ -1,3 +1,15 @@
+.hero {
+  position: relative;
+  width: min(100%, calc(100vh * 4000 / 2505));
+  margin-inline: auto;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .caption {
   position: absolute;
   z-index: 4;
@@ -22,20 +34,30 @@
 
 .intro,
 .split,
-.reverse {
+.closing {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   align-items: center;
   gap: 10px;
 }
 
-.intro {
+.intro,
+.closing {
   padding-block: 15px;
+}
+
+.closing {
+  padding-block: 25px;
 }
 
 .gallery {
   display: grid;
   gap: 200px;
+  padding-block: 10px;
+}
+
+.finalImages .wide {
+  padding-block: 10px;
 }
 
 .story picture,
@@ -49,34 +71,22 @@
   object-fit: cover;
 }
 
-.wide:last-child img {
-  height: 90vh;
-}
-
 .detail {
   grid-column: 1 / span 6;
 }
 
 .detail img {
-  height: auto;
-  aspect-ratio: 4 / 5;
+  height: 80vh;
+  object-fit: cover;
+  object-position: center 65%;
 }
 
 .split p {
   grid-column: 8 / span 4;
 }
 
-.reverse .detail {
-  grid-column: 7 / span 6;
-}
-
-.reverse img {
-  aspect-ratio: 4000 / 2252;
-}
-
-.reverse p {
+.closing p {
   grid-column: 2 / span 4;
-  grid-row: 1;
 }
 
 @media (max-width: 1023px) {
@@ -91,7 +101,7 @@
 
   .intro,
   .split,
-  .reverse {
+  .closing {
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -106,8 +116,17 @@
     gap: 150px;
   }
 
-  .wide img,
-  .wide:last-child img {
+  .closing {
+    padding-block: 20px;
+  }
+
+  .detail img {
+    height: auto;
+    max-height: 80vh;
+    aspect-ratio: 4 / 5;
+  }
+
+  .wide img {
     height: auto;
     aspect-ratio: 4 / 3;
   }
@@ -118,16 +137,11 @@
     flex-direction: column;
   }
 
-  .mobileHero :global(.mobile-cover) {
-    background-position: 38% center;
-  }
-
   .gallery {
     gap: 100px;
   }
 
-  .wide img,
-  .wide:last-child img {
+  .wide img {
     height: 50vh;
     aspect-ratio: auto;
   }

@@ -1,6 +1,5 @@
-import LayoutBoard, { LoadingCurtain, SectionSpacer } from "@/components/LayoutBoard";
+import { LoadingCurtain, SectionSpacer } from "@/components/LayoutBoard";
 import PageFrame from "@/components/PageFrame";
-import ProjectCover from "@/components/ProjectCover";
 import SiteNavigation from "@/components/SiteNavigation";
 import SiteFooter from "@/components/SiteFooter";
 import styles from "@/styles/Storskogen.module.css";
@@ -17,27 +16,19 @@ function imageUrl(asset, width) {
   return `https://cdn.sanity.io/images/aiutoffh/content/${asset}.jpg?w=${width}&auto=format`;
 }
 
-function Hero({ mobile = false }) {
+function Hero() {
   return (
-    <section
-      id={mobile ? "mobile-project-hero" : "project-hero"}
-      className={mobile ? `mobile-section ${styles.mobileHero}` : "desktop-section"}
-    >
-      <LayoutBoard>
-        <div className="layout-item cover-media item-html">
-          <div className="item-content">
-            <ProjectCover
-              mobile={mobile}
-              tabletSrc={mobile ? imageUrl(kitchen, 1920) : undefined}
-              src={imageUrl(kitchen, mobile ? 1440 : 2560)}
-            />
-          </div>
-        </div>
-        <div className={styles.caption}>
-          <strong>{title}</strong>
-          <span>SOLVINKELN FASTIGHETER</span>
-        </div>
-      </LayoutBoard>
+    <section id="project-hero" className={styles.hero}>
+      <picture>
+        <source media="(max-width: 767px)" srcSet={imageUrl(kitchen, 1440)} />
+        <source media="(max-width: 1023px)" srcSet={imageUrl(kitchen, 1920)} />
+        <img src={imageUrl(kitchen, 2560)} width="4000" height="2505"
+          alt="Dark timber kitchen with a stone island" fetchPriority="high" />
+      </picture>
+      <div className={styles.caption}>
+        <strong>{title}</strong>
+        <span>SOLVINKELN FASTIGHETER</span>
+      </div>
     </section>
   );
 }
@@ -63,7 +54,6 @@ export default function StorskogenPage() {
       <SiteNavigation />
       <LoadingCurtain />
       <Hero />
-      <Hero mobile />
       <main className={styles.story}>
         <div className={styles.intro}>
           <p>
@@ -88,15 +78,20 @@ export default function StorskogenPage() {
             </p>
           </div>
           <Render wide asset={bedroom} alt="Bedroom in soft neutral tones with a pendant light above the bed" />
-          <div className={styles.reverse}>
-            <Render asset={front} alt="Street-facing entrances and glass balconies framed by pale timber" />
-            <p>
-              Particular attention was given to natural light, from soft shadows
-              across the interiors to the changing character of timber façades.
-              Our aim was to capture the quiet beauty of everyday life and help
-              future residents imagine themselves at home.
-            </p>
-          </div>
+        </div>
+        <SectionSpacer id="section-spacing-2" />
+        <div className={styles.closing}>
+          <p>
+            Particular attention was given to natural light, from soft shadows
+            across the interiors to the changing character of timber façades.
+            Our aim was to capture the quiet beauty of everyday life and help
+            future residents imagine themselves at home.
+          </p>
+        </div>
+        <SectionSpacer id="section-spacing-3" />
+        <div className={styles.finalImages}>
+          <Render wide asset={front} alt="Street-facing entrances and glass balconies framed by pale timber" />
+          <SectionSpacer id="section-spacing-4" />
           <Render wide asset={living} alt="Living and dining room opening onto a sunlit garden" />
         </div>
       </main>
