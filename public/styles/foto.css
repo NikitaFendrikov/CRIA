@@ -721,14 +721,14 @@
   object-fit: cover;
 }
 
-#section-spacing-3 .layout-board {
+:is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .layout-board {
   height: 200px;
   background-color: #ffffff;
 }
-#section-spacing-3 .board-overlay {
+:is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-overlay {
   height: 200px;
 }
-#section-spacing-3 .board-backdrop {
+:is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-backdrop {
   height: 200px;
   background-position: center center;
   background-attachment: scroll;
@@ -736,32 +736,32 @@
   background-repeat: no-repeat;
 }
 @media screen and (max-width: 1023px) {
-  #section-spacing-3 .board-backdrop {
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-backdrop {
     background-attachment: scroll;
   }
 }
 @media screen and (max-width: 1023px) {
-  #section-spacing-3 .layout-board,
-  #section-spacing-3 .board-overlay,
-  #section-spacing-3 .board-backdrop {
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .layout-board,
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-overlay,
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-backdrop {
     height: 150px;
   }
-  #section-spacing-3 .board-backdrop {
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-backdrop {
     background-attachment: scroll;
   }
 }
 @media screen and (max-width: 767px) {
-  #section-spacing-3 .board-backdrop {
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-backdrop {
     background-attachment: scroll;
   }
 }
 @media screen and (max-width: 767px) {
-  #section-spacing-3 .layout-board,
-  #section-spacing-3 .board-overlay,
-  #section-spacing-3 .board-backdrop {
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .layout-board,
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-overlay,
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-backdrop {
     height: 100px;
   }
-  #section-spacing-3 .board-backdrop {
+  :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .board-backdrop {
     background-attachment: scroll;
   }
 }
