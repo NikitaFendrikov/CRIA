@@ -82,6 +82,9 @@ export default function FotoPage() {
               <ProjectCover src="https://cdn.sanity.io/images/aiutoffh/content/cc1ab9e5ab4828cbf7331637e03677ffbe8c8f48-4000x2667.jpg?w=2560&auto=format" />
             </div>
           </div>
+          <div className="layout-item cover-shade item-shape">
+            <div className="item-content"> </div>
+          </div>
           <div className="layout-item project-client item-text">
             <div className="item-content">{"FOTOETCETERA AS"}</div>
           </div>
@@ -96,6 +99,9 @@ export default function FotoPage() {
             <div className="item-content">
               <ProjectCover mobile src="https://cdn.sanity.io/images/aiutoffh/content/cc1ab9e5ab4828cbf7331637e03677ffbe8c8f48-4000x2667.jpg?w=1440&auto=format" />
             </div>
+          </div>
+          <div className="layout-item cover-shade item-shape">
+            <div className="item-content"> </div>
           </div>
           <div className="layout-item project-client item-text">
             <div className="item-content">{"FOTOETCETERA"}</div>
