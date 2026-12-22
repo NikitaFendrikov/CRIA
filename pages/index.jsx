@@ -403,14 +403,14 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"https://cdn.sanity.io/images/aiutoffh/content/f6f482aa6a8b907613f057e76d32b9d9ca9dbc4c-1536x1024.png"}
-                  alt="Partner 4"
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/d61b1b5645c08c37be2b4bc39e7b84a0d9eee9f5-1772x503.png"}
+                  alt="Solvinkeln Fastigheter"
                   loading="lazy"
                   style={{
                     maxWidth: "100%",
                     maxHeight: "100%",
-                    width: "100%",
-                    height: "100%",
+                    width: "94%",
+                    height: "40%",
                     objectFit: "contain",
                   }}
                 />
@@ -593,12 +593,12 @@ export default function HomePage() {
               >
                 <img
                   className="fade-image"
-                  src={"https://cdn.sanity.io/images/aiutoffh/content/f6f482aa6a8b907613f057e76d32b9d9ca9dbc4c-1536x1024.png"}
-                  alt="Partner 4"
+                  src={"https://cdn.sanity.io/images/aiutoffh/content/d61b1b5645c08c37be2b4bc39e7b84a0d9eee9f5-1772x503.png"}
+                  alt="Solvinkeln Fastigheter"
                   loading="lazy"
                   style={{
-                    width: "100%",
-                    height: "100%",
+                    width: "94%",
+                    height: "40%",
                     objectFit: "contain",
                   }}
                 />
