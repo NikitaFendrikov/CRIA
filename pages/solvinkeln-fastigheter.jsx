@@ -90,8 +90,10 @@ export default function StorskogenPage() {
         </div>
         <SectionSpacer id="section-spacing-3" />
         <div className={styles.finalImages}>
-          <Render wide asset={front} alt="Street-facing entrances and glass balconies framed by pale timber" />
-          <SectionSpacer id="section-spacing-4" />
+          <div className="desktop-section">
+            <Render wide asset={front} alt="Street-facing entrances and glass balconies framed by pale timber" />
+            <SectionSpacer id="section-spacing-4" />
+          </div>
           <Render wide asset={living} alt="Living and dining room opening onto a sunlit garden" />
         </div>
       </main>

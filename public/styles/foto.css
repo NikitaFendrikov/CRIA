@@ -524,7 +524,7 @@
   height: 100%;
   background-color: #000;
   background-size: cover;
-  background-position: 85% top;
+  background-position: center center;
   background-repeat: no-repeat;
   opacity: 0;
   transition: opacity 0.4s ease;
