@@ -3731,6 +3731,19 @@
 .fade-image.loaded {
   opacity: 1;
 }
+@media (max-width: 1023px) {
+  #featured-project .layout-board,
+  #featured-project .board-overlay,
+  #featured-project .board-backdrop,
+  #featured-project .desktop-wrapper {
+    min-height: 0;
+    height: 100dvh;
+  }
+  #featured-project .desktop-wrapper img {
+    max-height: calc(100dvh - 160px);
+    object-fit: contain;
+  }
+}
 @media (min-width: 768px) and (max-width: 1023px) {
   .desktop-wrapper img {
     max-height: calc(100vh - 160px);
