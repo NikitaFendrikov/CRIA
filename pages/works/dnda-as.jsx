@@ -113,7 +113,7 @@ export default function DndaAsPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "80vh",
+              aspectRatio: "4000 / 2995",
               position: "relative",
             }}
           >
@@ -122,7 +122,7 @@ export default function DndaAsPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/1a89dda95dab35be1ebb47d54b9d56233f3469aa-4000x2995.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", height: "auto", width: "100%" }}
             />
           </div>
         </div>
@@ -138,7 +138,7 @@ export default function DndaAsPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "50vh",
+              aspectRatio: "4000 / 2995",
               position: "relative",
             }}
           >
@@ -147,7 +147,7 @@ export default function DndaAsPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/1a89dda95dab35be1ebb47d54b9d56233f3469aa-4000x2995.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", height: "auto", width: "100%" }}
             />
           </div>
         </div>
@@ -218,7 +218,7 @@ export default function DndaAsPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "80vh",
+              aspectRatio: "4000 / 2593",
               position: "relative",
             }}
           >
@@ -227,7 +227,7 @@ export default function DndaAsPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/04d9e4ea7c0b6fec806ca6a69665a67a6b962dca-4000x2593.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", height: "auto", width: "100%" }}
             />
           </div>
         </div>
@@ -243,7 +243,7 @@ export default function DndaAsPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "50vh",
+              aspectRatio: "4000 / 2593",
               position: "relative",
             }}
           >
@@ -252,7 +252,7 @@ export default function DndaAsPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/04d9e4ea7c0b6fec806ca6a69665a67a6b962dca-4000x2593.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", height: "auto", width: "100%" }}
             />
           </div>
         </div>
