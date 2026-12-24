@@ -8,7 +8,6 @@ const kitchen = "ecd3768f2d3a2971f3cc0abf1998dfd6370fe4a5-4000x2505";
 const rear = "2f71d296b14ece5841887effbacc6d4d0f8d452d-5120x2880";
 const dining = "d53bc230b40f6321a53a8703cbe924fa47a059f5-2960x3700";
 const bedroom = "42559e857693f752d90aa7d87373746520abc286-7400x4618";
-const front = "c76972c4df34071b0a5c4153f6d3ed1bea9d743b-4000x2252";
 const living = "1950059f1e45933b3caba6aa57e8ffc40d21b58c-7400x4618";
 const title = "STORSKOGEN, SWEDEN";
 
@@ -90,10 +89,6 @@ export default function StorskogenPage() {
         </div>
         <SectionSpacer id="section-spacing-3" />
         <div className={styles.finalImages}>
-          <div className="desktop-section">
-            <Render wide asset={front} alt="Street-facing entrances and glass balconies framed by pale timber" />
-            <SectionSpacer id="section-spacing-4" />
-          </div>
           <Render wide asset={living} alt="Living and dining room opening onto a sunlit garden" />
         </div>
       </main>
