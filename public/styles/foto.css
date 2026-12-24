@@ -672,9 +672,22 @@
 }
 
 .text-content {
-  padding-top: 150px;
   font-size: 16px;
   line-height: 1.4;
+}
+
+/* Keep the bottom 90% of the 4000 × 2250 living room render. */
+#living-room picture {
+  display: block;
+  position: relative;
+  aspect-ratio: 4000 / 2025;
+  overflow: hidden;
+}
+
+#living-room img {
+  position: absolute;
+  bottom: 0;
+  left: 0;
 }
 
 /* Мобильные элементы */
