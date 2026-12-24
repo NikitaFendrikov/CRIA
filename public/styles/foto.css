@@ -638,6 +638,7 @@
 }
 
 .gallery-desktop {
+  align-items: center;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 10px;
@@ -658,16 +659,6 @@
   grid-column: span 6;
   display: flex;
   flex-direction: column;
-}
-
-.gallery-image-desktop {
-  /* убрано фиксированное height */
-}
-
-.gallery-image-desktop img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
 }
 
 .gallery-spacer {
@@ -699,13 +690,7 @@
 
 /* Только для изображения */
 .gallery-image-mobile {
-  height: 30vh;
-}
-
-.gallery-image-mobile img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
 }
 
 /* Новый класс для текста в мобильной версии */
@@ -716,9 +701,9 @@
 
 /* Общие стили изображения */
 .gallery-image img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
 }
 
 :is(#section-spacing-3, #before-interiors, #before-kitchen, #before-living-room) .layout-board {

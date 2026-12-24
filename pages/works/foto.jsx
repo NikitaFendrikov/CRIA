@@ -7,58 +7,21 @@ import SiteNavigation from "@/components/SiteNavigation";
 import PageFrame from "@/components/PageFrame";
 import SiteFooter from "@/components/SiteFooter";
 
-function WideRender({ id, src, alt }) {
+function WideRender({ id, src, alt, width, height }) {
   return (
-  <section id={id}>
-    <div
-      className="desktop-layout"
-      style={{
-        display: "grid",
-        gridTemplateColumns: "repeat(12, 1fr)",
-        gap: "10px",
-        padding: "10px",
-      }}
-    >
-      <div
-        style={{
-          gridColumn: "span 12",
-          height: "80vh",
-          position: "relative",
-        }}
-      >
-        <img
-          src={src + "?w=2560&auto=format"}
-          alt={alt}
-          loading="lazy"
-          style={{ height: "100%", width: "100%", objectFit: "cover" }}
-        />
-      </div>
-    </div>
-    <div
-      className="mobile-layout"
-      style={{
-        display: "none",
-        gridTemplateColumns: "repeat(12, 1fr)",
-        gap: "10px",
-        padding: "10px",
-      }}
-    >
-      <div
-        style={{
-          gridColumn: "span 12",
-          height: "50vh",
-          position: "relative",
-        }}
-      >
+    <section id={id} style={{ padding: "10px" }}>
+      <picture>
+        <source media="(min-width: 1024px)" srcSet={src + "?w=2560&auto=format"} />
         <img
           src={src + "?w=1280&auto=format"}
+          width={width}
+          height={height}
           alt={alt}
           loading="lazy"
-          style={{ height: "100%", width: "100%", objectFit: "cover" }}
+          style={{ display: "block", width: "100%", height: "auto" }}
         />
-      </div>
-    </div>
-  </section>
+      </picture>
+    </section>
   );
 }
 
@@ -161,6 +124,8 @@ export default function FotoPage() {
       <WideRender
         id="image-grid"
         src="https://cdn.sanity.io/images/aiutoffh/content/a736f53a6c695e439e5de3e302747ad8329c581a-6000x4000.jpg"
+        width={6000}
+        height={4000}
         alt="Aerial view of the three houses"
       />
       <section id="section-spacing-2" className="desktop-section">
@@ -171,6 +136,8 @@ export default function FotoPage() {
           <div className="gallery-item-desktop">
             <div className="gallery-image gallery-image-desktop">
               <img
+                width={6000}
+                height={4000}
                 src={"https://cdn.sanity.io/images/aiutoffh/content/749a19e1313ec00786716715dba32241cc7d40af-6000x4000.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
@@ -189,8 +156,10 @@ export default function FotoPage() {
         </div>
         <div className="mobile-layout gallery-mobile">
           <div className="gallery-item-mobile">
-            <div className="gallery-image gallery-image-mobile">
+            <div className="gallery-image gallery-image-mobile" style={{ aspectRatio: "auto" }}>
               <img
+                width={6000}
+                height={4000}
                 src={"https://cdn.sanity.io/images/aiutoffh/content/749a19e1313ec00786716715dba32241cc7d40af-6000x4000.jpg?w=1280&auto=format"}
                 alt="Описание изображения"
                 loading="lazy"
@@ -203,6 +172,8 @@ export default function FotoPage() {
       <WideRender
         id="house-exterior"
         src="https://cdn.sanity.io/images/aiutoffh/content/903ce5424143dbeb17233c2b3f4b1e2509fa43a9-4000x2666.jpg"
+        width={4000}
+        height={2666}
         alt="Two hillside houses viewed from the road"
       />
       <SectionSpacer id="before-interiors" />
@@ -261,6 +232,8 @@ export default function FotoPage() {
       <WideRender
         id="image-grid-3"
         src="https://cdn.sanity.io/images/aiutoffh/content/e4644822294796d1a6c40d76b30412fa846e989c-4000x2664.png"
+        width={4000}
+        height={2664}
         alt="Rooftop terrace overlooking the fjord"
       />
       <SectionSpacer id="before-kitchen" />
@@ -269,7 +242,7 @@ export default function FotoPage() {
           className="desktop-layout"
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -277,7 +250,7 @@ export default function FotoPage() {
           <div
             style={{
               gridColumn: "span 6",
-              height: "60vh",
+              alignSelf: "center",
               position: "relative",
             }}
           >
@@ -285,27 +258,25 @@ export default function FotoPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/f205aca378d6c0c2290fe43a43ba7415160cd164-4000x2667.jpg?w=1440&auto=format"}
               alt="Oak kitchen island facing the window"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
           <div style={{ gridColumn: "span 1" }}></div>
           <div
             style={{
               gridColumn: "span 4",
-              height: "60vh",
+              alignSelf: "center",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
             }}
           >
-            <div style={{ height: "60%" }}>
-              <img
-                src={"https://cdn.sanity.io/images/aiutoffh/content/4b16dab03cf46e935cadf595a33787c8923660e1-4000x2667.jpg?w=980&auto=format"}
-                alt="Dining area beside the kitchen"
-                loading="lazy"
-                style={{ width: "100%", objectFit: "cover" }}
-              />
-            </div>
+            <img
+              src={"https://cdn.sanity.io/images/aiutoffh/content/4b16dab03cf46e935cadf595a33787c8923660e1-4000x2667.jpg?w=980&auto=format"}
+              alt="Dining area beside the kitchen"
+              loading="lazy"
+              style={{ display: "block", width: "100%", height: "auto" }}
+            />
           </div>
           <div style={{ gridColumn: "span 1" }}></div>
         </div>
@@ -313,7 +284,7 @@ export default function FotoPage() {
           className="mobile-layout"
           style={{
             display: "none",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -321,7 +292,7 @@ export default function FotoPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "30vh",
+              aspectRatio: "auto",
               position: "relative",
             }}
           >
@@ -329,13 +300,13 @@ export default function FotoPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/f205aca378d6c0c2290fe43a43ba7415160cd164-4000x2667.jpg?w=1280&auto=format"}
               alt="Oak kitchen island facing the window"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
           <div
             style={{
               gridColumn: "span 12",
-              height: "30vh",
+              aspectRatio: "auto",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -346,7 +317,7 @@ export default function FotoPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/4b16dab03cf46e935cadf595a33787c8923660e1-4000x2667.jpg?w=1280&auto=format"}
               alt="Dining area beside the kitchen"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
         </div>
@@ -355,6 +326,8 @@ export default function FotoPage() {
       <WideRender
         id="living-room"
         src="https://cdn.sanity.io/images/aiutoffh/content/0d5e62aaf8734b760a5c6399c9fdccb5ff77bb17-4000x2250.jpg"
+        width={4000}
+        height={2250}
         alt="Living room with panoramic views of the Oslofjord"
       />
       <SectionSpacer id="section-spacing-5" />
