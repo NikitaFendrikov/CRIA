@@ -113,7 +113,7 @@ export default function J3ArchitectsPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "80vh",
+              aspectRatio: "16 / 9",
               position: "relative",
             }}
           >
@@ -122,7 +122,7 @@ export default function J3ArchitectsPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/fe8ec8e48a8737753efea259722805e932d5d8bd-4000x2250.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", height: "auto", width: "100%" }}
             />
           </div>
         </div>
@@ -138,7 +138,7 @@ export default function J3ArchitectsPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "50vh",
+              aspectRatio: "16 / 9",
               position: "relative",
             }}
           >
@@ -147,7 +147,7 @@ export default function J3ArchitectsPage() {
               src={"https://cdn.sanity.io/images/aiutoffh/content/fe8ec8e48a8737753efea259722805e932d5d8bd-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", height: "auto", width: "100%" }}
             />
           </div>
         </div>
