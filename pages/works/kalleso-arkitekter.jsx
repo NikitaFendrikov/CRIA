@@ -109,7 +109,7 @@ export default function KallesoArkitekterPage() {
           className="desktop-layout"
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -117,35 +117,37 @@ export default function KallesoArkitekterPage() {
           <div
             style={{
               gridColumn: "span 6",
-              height: "60vh",
+              alignSelf: "center",
               position: "relative",
             }}
           >
             <img
+              width={4000}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/d5d5d4ccecce00b9d5a4311b80ec84267e1985d4-4000x2250.jpg?w=1440&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
           <div style={{ gridColumn: "span 1" }}></div>
           <div
             style={{
               gridColumn: "span 4",
-              height: "60vh",
+              alignSelf: "center",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
             }}
           >
-            <div style={{ height: "60%" }}>
-              <img
-                src={"https://cdn.sanity.io/images/aiutoffh/content/ca764f3139ecfab57f8b8ab7ef9ad48281e99eff-4000x2250.jpg?w=980&auto=format"}
-                alt="Описание изображения"
-                loading="lazy"
-                style={{ width: "100%", objectFit: "cover" }}
-              />
-            </div>
+            <img
+              width={4000}
+              height={2250}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/ca764f3139ecfab57f8b8ab7ef9ad48281e99eff-4000x2250.jpg?w=980&auto=format"}
+              alt="Описание изображения"
+              loading="lazy"
+              style={{ display: "block", width: "100%", height: "auto" }}
+            />
           </div>
           <div style={{ gridColumn: "span 1" }}></div>
         </div>
@@ -153,7 +155,7 @@ export default function KallesoArkitekterPage() {
           className="mobile-layout"
           style={{
             display: "none",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -161,21 +163,23 @@ export default function KallesoArkitekterPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "30vh",
+              aspectRatio: "auto",
               position: "relative",
             }}
           >
             <img
+              width={4000}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/d5d5d4ccecce00b9d5a4311b80ec84267e1985d4-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
           <div
             style={{
               gridColumn: "span 12",
-              height: "30vh",
+              aspectRatio: "auto",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -183,10 +187,12 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
+              width={4000}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/ca764f3139ecfab57f8b8ab7ef9ad48281e99eff-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
         </div>
@@ -249,7 +255,7 @@ export default function KallesoArkitekterPage() {
           className="desktop-layout"
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -257,15 +263,17 @@ export default function KallesoArkitekterPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "80vh",
+              aspectRatio: "auto",
               position: "relative",
             }}
           >
             <img
+              width={4000}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/533e086a742858f0d8a82fce784515630932d063-4000x2250.jpg?w=2560&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
         </div>
@@ -273,7 +281,7 @@ export default function KallesoArkitekterPage() {
           className="mobile-layout"
           style={{
             display: "none",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -281,15 +289,17 @@ export default function KallesoArkitekterPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "50vh",
+              aspectRatio: "auto",
               position: "relative",
             }}
           >
             <img
+              width={4000}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/533e086a742858f0d8a82fce784515630932d063-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
         </div>
@@ -300,7 +310,7 @@ export default function KallesoArkitekterPage() {
           className="desktop-layout"
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -309,43 +319,44 @@ export default function KallesoArkitekterPage() {
           <div
             style={{
               gridColumn: "span 4",
-              height: "60vh",
+              alignSelf: "center",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
             }}
           >
-            <div style={{ height: "60%" }}>
-              <img
-                src={"https://cdn.sanity.io/images/aiutoffh/content/7ac3cfd17d8b20055ca6bf3809529fd6bb959e43-4000x2250.jpg?w=960&auto=format"}
-                alt="Описание изображения"
-                loading="lazy"
-                style={{ width: "100%", objectFit: "cover" }}
-              />
-            </div>
+            <img
+              width={4000}
+              height={2250}
+              src={"https://cdn.sanity.io/images/aiutoffh/content/7ac3cfd17d8b20055ca6bf3809529fd6bb959e43-4000x2250.jpg?w=960&auto=format"}
+              alt="Описание изображения"
+              loading="lazy"
+              style={{ display: "block", width: "100%", height: "auto" }}
+            />
           </div>
           <div style={{ gridColumn: "span 1" }}></div>
           <div
             style={{
               gridColumn: "span 6",
-              height: "60vh",
+              alignSelf: "center",
               position: "relative",
             }}
           >
             <img
+              width={3989}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/6c6b597f45cd1c0442e27a8988274b02c988d000-3989x2250.jpg?w=1440&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
-          <div style={{ gridColumn: "span 1" }}></div>
         </div>
         <div
           className="mobile-layout"
           style={{
             display: "none",
-            gridTemplateColumns: "repeat(12, 1fr)",
+            gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
             gap: "10px",
             padding: "10px",
           }}
@@ -353,21 +364,23 @@ export default function KallesoArkitekterPage() {
           <div
             style={{
               gridColumn: "span 12",
-              height: "30vh",
+              aspectRatio: "auto",
               position: "relative",
             }}
           >
             <img
+              width={4000}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/7ac3cfd17d8b20055ca6bf3809529fd6bb959e43-4000x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
           <div
             style={{
               gridColumn: "span 12",
-              height: "30vh",
+              aspectRatio: "auto",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -375,10 +388,12 @@ export default function KallesoArkitekterPage() {
             }}
           >
             <img
+              width={3989}
+              height={2250}
               src={"https://cdn.sanity.io/images/aiutoffh/content/6c6b597f45cd1c0442e27a8988274b02c988d000-3989x2250.jpg?w=1280&auto=format"}
               alt="Описание изображения"
               loading="lazy"
-              style={{ height: "100%", width: "100%", objectFit: "cover" }}
+              style={{ display: "block", width: "100%", height: "auto" }}
             />
           </div>
         </div>
