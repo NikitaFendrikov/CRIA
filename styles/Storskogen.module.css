@@ -17,7 +17,12 @@
   position: absolute;
   z-index: 4;
   top: 50%;
-  left: 10px;
+  left: 0;
+  box-sizing: border-box;
+  min-height: 70px;
+  padding-inline: 10px 20px;
+  background: rgb(0 0 0 / 40%);
+  justify-content: center;
   transform: translateY(-50%);
   display: flex;
   flex-direction: column;
@@ -105,8 +110,11 @@
 
   .caption {
     top: auto;
-    bottom: 20px;
-    right: 10px;
+    bottom: 0;
+    right: 0;
+    min-height: 65px;
+    padding: 10px 10px 20px;
+    align-items: flex-end;
     transform: none;
     flex-direction: row;
     justify-content: space-between;
@@ -142,6 +150,10 @@
   }
 
   .caption {
+    right: auto;
+    max-width: 100%;
+    padding-right: 20px;
+    align-items: flex-start;
     flex-direction: column;
   }
 
